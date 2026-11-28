@@ -2114,7 +2114,7 @@
    "leaders": [],
    "kind": "trip",
    "status": "LIVE",
-   "ran": false
+   "ran": true
   },
   "Nicaragua Surf Camp May 9 '27": {
    "trip": "Surf Camp",
@@ -2337,7 +2337,7 @@
    ],
    "kind": "trip",
    "status": "LIVE",
-   "ran": false
+   "ran": true
   },
   "Croatia #2 '27": {
    "trip": "Island Takeover",
