@@ -2080,7 +2080,7 @@
    "leaders": [],
    "kind": "trip",
    "status": "LIVE",
-   "ran": false
+   "ran": true
   },
   "Bali #1 'Singles' '27": {
    "trip": "Bali Activated",
