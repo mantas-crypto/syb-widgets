@@ -66,7 +66,7 @@ TAB_DEST = [
     ("cote d'azure", "France (riviera)"), ("chamonix", "France (ski)"), ("val thorens", "France (ski)"),
     ("amalfi", "Amalfi"), ("italy dolomites", "Dolomites"), ("dolomites", "Dolomites"), ("italy", "Amalfi"),
     ("red sea", "Egypt"), ("zermatt", "Switzerland"), ("la ", "LA"), ("nyc", "NYC"), ("black tie", "NYC"),
-    ("pre-gala", "NYC"), ("las vegas", "Las Vegas"), ("nicaragua", "Nicaragua"),
+    ("pre-gala", "NYC"), ("las vegas", "Las Vegas"), ("nicaragua", "Nicaragua"), ("new zealand", "New Zealand"),
 ]
 # HQ destination -> (place line, short name for "Erin's ... trip", trip page, country code for the flag)
 PLACES = {
@@ -91,6 +91,7 @@ PLACES = {
     "Greece": ("Greece", "Greece", "/greece", "GR"),
     "Portugal": ("Portugal", "Portugal", "/portugal", "PT"),
     "Norway": ("Norway", "Norway", "/norway", "NO"),
+    "New Zealand": ("South Island, New Zealand", "New Zealand", "/new-zealand", "NZ"),
     "Ireland": ("Ireland", "Ireland", "", "IE"),
     "Mexico": ("Mexico", "Mexico", "", "MX"),
     "NYC": ("New York City", "New York", "", "US"),
@@ -107,7 +108,7 @@ PLACES = {
 }
 COUNTRY = {"NI": "Nicaragua", "ID": "Indonesia", "FI": "Finland", "FR": "France", "IT": "Italy", "KE": "Kenya", "HR": "Croatia",
            "IS": "Iceland", "TR": "Turkey", "MA": "Morocco", "EG": "Egypt", "JP": "Japan", "PH": "Philippines", "BZ": "Belize",
-           "GT": "Guatemala", "CH": "Switzerland", "GR": "Greece", "PT": "Portugal", "NO": "Norway", "IE": "Ireland", "MX": "Mexico",
+           "GT": "Guatemala", "CH": "Switzerland", "GR": "Greece", "PT": "Portugal", "NO": "Norway", "NZ": "New Zealand", "IE": "Ireland", "MX": "Mexico",
            "US": "United States", "ES": "Spain", "CU": "Cuba", "HN": "Honduras", "CR": "Costa Rica"}
 
 
