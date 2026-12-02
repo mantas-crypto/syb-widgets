@@ -1819,7 +1819,7 @@
     "Erin M."
    ],
    "kind": "trip",
-   "status": "LIVE",
+   "status": "DONE",
    "ran": true
   },
   "Nicaragua Academy '26": {
@@ -1832,7 +1832,7 @@
     "Mantas Z."
    ],
    "kind": "trip",
-   "status": "LIVE",
+   "status": "RUNNING",
    "ran": true
   },
   "Nicaragua SURF YOGA BEER (w ACADEMY) '26": {
@@ -1845,7 +1845,7 @@
     "Sam K."
    ],
    "kind": "trip",
-   "status": "LIVE",
+   "status": "RUNNING",
    "ran": true
   },
   "Nicaragua NYE '26": {
@@ -2037,12 +2037,28 @@
    "status": "LIVE",
    "ran": false
   },
+  "Nicaragua Surf Yoga Beer Mar 14 '27": {
+   "start": "2027-03-14",
+   "end": "2027-03-19",
+   "trip": "Surf Yoga Beer",
+   "dest": "Nicaragua",
+   "ran": true,
+   "leaders": [
+    "Holly L.",
+    "Bri F."
+   ],
+   "kind": "trip",
+   "status": "LIVE"
+  },
   "Finland #2 '27": {
    "start": "2027-03-19",
    "end": "2027-03-24",
    "trip": "Northern Delights",
    "dest": "Finland",
-   "leaders": [],
+   "leaders": [
+    "Mantas Z.",
+    "Adam F."
+   ],
    "kind": "trip",
    "status": "LIVE",
    "ran": true
@@ -2066,18 +2082,21 @@
    "end": "2027-03-29",
    "dest": "Nicaragua",
    "leaders": [
-    "Sarah C."
+    "Sarah C.",
+    "Jillian M."
    ],
    "kind": "trip",
    "status": "LIVE",
-   "ran": false
+   "ran": true
   },
   "Nicaragua Surf Yoga Beer Mar 29 '27": {
    "trip": "Surf Yoga Beer",
    "start": "2027-03-29",
    "end": "2027-04-03",
    "dest": "Nicaragua",
-   "leaders": [],
+   "leaders": [
+    "Jillian M."
+   ],
    "kind": "trip",
    "status": "LIVE",
    "ran": true
@@ -2124,7 +2143,7 @@
    "leaders": [],
    "kind": "trip",
    "status": "LIVE",
-   "ran": false
+   "ran": true
   },
   "Egypt '27": {
    "trip": "Pharaoh's Fiesta",
