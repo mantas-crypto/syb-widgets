@@ -20,8 +20,12 @@ filled in when the block is saved.
 | head.html | page Inject code | tracking, share button, loads dist/leader/syb-leader.min.js |
 
 Live departures (spots left, sold out, price, link) are read after the page opens, in the background, from the
-full calendar (/calendar prints every departure as an `article.sc-card` with data attributes), and kept for
-15 minutes in the visitor's session. The leader pages print nothing from Easol themselves: Easol's
+full calendar, and kept for 15 minutes in the visitor's session. Since the list design went live on /calendar
+(Nov 17 2026) the page itself only prints its first screen of departures (`i.cbd` in `#cbdata`); every departure
+is on `/calendar?part=all` as an `article.sc-card`. The script reads that, falls back to /calendar, and
+understands both card formats. Which trips a leader is on never depends on this: the cards come from
+dist/leaders/<key>.json and still show (without spots and prices) if the calendar cannot be read. Until Dec 2
+2026 the script read /calendar alone, found no cards after the swap and left every page on its saved cards. The leader pages print nothing from Easol themselves: Easol's
 product_search Liquid made each page take 8 to 12 seconds to open (Oct 16 2026), so it was taken out.
 `live-departures.liquid` is kept for a page that wants the list printed in place (the script reads a
 `#syl-live` list on the page first); it is not used on the leader pages.

@@ -9,8 +9,10 @@ read, the pages keep their trips from history.json.
 
 Where each part of a leader page comes from
   Upcoming trips   Leader Hub Feed, TRIPS tab (synced from SYB HQ, so adding a leader to a trip tab in HQ
-                   adds the trip to their page). Spots left, sold out and prices are NOT here: the page reads
-                   those live from Easol on every visit (product_search in the trips block).
+                   adds the trip to their page). TRIPS only lists departures with bookings, so the Public Feed's
+                   HQ_STAFF tab (SYB HQ's STAFF blocks, see HQ_URLS) adds trips before their first booking and
+                   decides the leaders of every trip that has not started (merge_hq). Spots left, sold out and
+                   prices are NOT here: the page reads those from the trip calendar on every visit.
                    Trip dates in TRIPS come from the Easol bookings (feed/easol_feed.py in syb-ros-sync). Until
                    Nov 8 2026 the end date came from a UTC time and ran one day late for every trip west of
                    London (Nicaragua, Belize, Guatemala); a stopgap here read a copy of the calendar, now removed.
@@ -28,6 +30,7 @@ Where each part of a leader page comes from
 
     python3 scripts/build-leaders.py                    # read the feed, update history, write the files
     python3 scripts/build-leaders.py --feed trips.csv   # use a saved copy of the TRIPS tab
+    python3 scripts/build-leaders.py --hq staff.csv     # use a saved copy of the HQ_STAFF tab
     python3 scripts/build-leaders.py --dry              # print what would change, write nothing
     python3 scripts/build-leaders.py --today 2026-11-01 # pretend it is another day
 """
@@ -42,6 +45,16 @@ FEED_GID = "1001"                                         # TRIPS tab: trip, sta
 FEED_URLS = [
     "https://docs.google.com/spreadsheets/d/%s/gviz/tq?tqx=out:csv&headers=1&sheet=TRIPS" % FEED_ID,
     "https://docs.google.com/spreadsheets/d/%s/export?format=csv&gid=%s" % (FEED_ID, FEED_GID),
+]
+# HQ_STAFF tab (added Dec 2 2026): one row per person per upcoming trip, straight from the STAFF blocks of the
+# trip tabs in SYB HQ (hub_tab, person, start_on, end_on, status, product). Copied with IMPORTRANGE from SYB HQ's
+# ALL STAFF and EASOL tabs: names, trips and dates only, no money. TRIPS only lists departures that have bookings,
+# so this is what puts a trip on a leader's page before its first booking. It shows #REF! until the IMPORTRANGE
+# link is allowed in the sheet; until then (or if it breaks) the pages follow TRIPS alone, as before.
+HQ_GID = "1006"
+HQ_URLS = [
+    "https://docs.google.com/spreadsheets/d/%s/gviz/tq?tqx=out:csv&headers=1&sheet=HQ_STAFF" % FEED_ID,
+    "https://docs.google.com/spreadsheets/d/%s/export?format=csv&gid=%s" % (FEED_ID, HQ_GID),
 ]
 NY = ZoneInfo("America/New_York")
 REVIEW_WINDOW = 45         # days after a trip ends that a review can still be about it (most land within two weeks)
@@ -131,22 +144,26 @@ def dest_of(tab, current=""):
     return first if first in PLACES else first.title()
 
 
+def fetch_csv(urls, first):
+    """The first of urls that answers with a CSV starting with column `first`, as text (None if none does)."""
+    import requests
+    for url in urls:
+        try:
+            r = requests.get(url, timeout=30)
+            if r.status_code == 200 and r.text.lstrip().lower().startswith((first + ',', '"%s"' % first)):
+                return r.text
+        except requests.RequestException:
+            pass
+    return None
+
+
 def read_feed(path=None):
     """TRIPS rows as dicts, or None when the feed cannot be read (then nothing is changed from it)."""
-    text = None
     if path:
         with open(path, encoding="utf-8") as f:
             text = f.read()
     else:
-        import requests
-        for url in FEED_URLS:
-            try:
-                r = requests.get(url, timeout=30)
-                if r.status_code == 200 and r.text.lstrip().lower().startswith(('trip,', '"trip"')):
-                    text = r.text
-                    break
-            except requests.RequestException:
-                pass
+        text = fetch_csv(FEED_URLS, "trip")
     if not text:
         return None
     rows = list(csv.DictReader(io.StringIO(text)))
@@ -154,6 +171,63 @@ def read_feed(path=None):
     if not rows or "leaders" not in rows[0] or "hub_tab" not in rows[0]:
         return None
     return rows
+
+
+def read_hq(path=None):
+    """HQ_STAFF rows (one per person per upcoming trip in SYB HQ), or None when the tab cannot be read or does not
+    hold real rows yet (#REF! before its IMPORTRANGE link is allowed)."""
+    if path:
+        with open(path, encoding="utf-8") as f:
+            text = f.read()
+    else:
+        text = fetch_csv(HQ_URLS, "hub_tab")
+    if not text:
+        return None
+    rows = [{k.strip(): (v or "").strip() for k, v in r.items() if k} for r in csv.DictReader(io.StringIO(text))]
+    need = {"hub_tab", "person", "start_on", "end_on", "status"}
+    if not rows or not need <= set(rows[0]):
+        return None
+    rows = [r for r in rows if r["hub_tab"] and r["person"] and not r["hub_tab"].startswith("#") and iso(r["start_on"])]
+    return rows or None
+
+
+def merge_hq(feed, hq, today):
+    """SYB HQ decides who leads what, and when. For a trip that has not started, its leaders are the people on its
+    HQ tab and its dates are HQ's (MASTER); a trip HQ has that TRIPS does not list yet (no bookings so far) is added
+    from HQ, with the Easol product's name. Trips under way or over keep what TRIPS says (HQ_STAFF only holds
+    upcoming trips). Returns (rows, trips added, trips whose leaders or dates changed)."""
+    if not hq:
+        return feed, 0, 0
+    by_tab = {}
+    for r in hq:
+        t = by_tab.setdefault(r["hub_tab"], {"people": [], "row": r})
+        if r["person"] not in t["people"]:
+            t["people"].append(r["person"])
+    out, seen, changed = [], set(), 0
+    for r in feed:
+        tab = r.get("hub_tab", "")
+        s = iso(r.get("start_on"))
+        if tab in by_tab and s and s >= today:
+            seen.add(tab)
+            h, people, new = by_tab[tab]["row"], by_tab[tab]["people"], {}
+            if set(people) != {x.strip() for x in r.get("leaders", "").split("/") if x.strip()}:
+                new["leaders"] = " / ".join(people)
+            if iso(h.get("end_on")) and (h["start_on"], h["end_on"]) != (r.get("start_on"), r.get("end_on")):
+                new["start_on"], new["end_on"] = h["start_on"], h["end_on"]   # e.g. Palawan: bookings say Feb 15, HQ Feb 17
+            if new:
+                r = dict(r, **new)
+                changed += 1
+        out.append(r)
+    added = 0
+    for tab, t in by_tab.items():
+        h = t["row"]
+        if tab in seen or any(r.get("hub_tab") == tab for r in out):
+            continue
+        out.append({"trip": h.get("product") or re.sub(r"\s*'\d\d$", "", tab), "start_on": h["start_on"],
+                    "end_on": h.get("end_on") or h["start_on"], "hub_tab": tab, "booked": "",
+                    "leaders": " / ".join(t["people"]), "lead": "", "status": h.get("status", "")})
+        added += 1
+    return out, added, changed
 
 
 def update_history(hist, rows):
@@ -458,6 +532,7 @@ def write_squad(today, dry=False):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--feed", help="saved copy of the TRIPS tab (CSV)")
+    ap.add_argument("--hq", help="saved copy of the HQ_STAFF tab (CSV)")
     ap.add_argument("--today", help="YYYY-MM-DD")
     ap.add_argument("--dry", action="store_true")
     a = ap.parse_args()
@@ -468,6 +543,10 @@ def main():
     hist = hist_doc["trips"]
     feed = read_feed(a.feed)
     log = {"today": today.isoformat(), "feed_rows": len(feed) if feed is not None else "unreadable"}
+    hq = read_hq(a.hq)
+    log["hq_rows"] = len(hq) if hq else "unreadable (TRIPS alone)"
+    if feed is not None and hq:
+        feed, log["hq_trips_added"], log["hq_leaders_changed"] = merge_hq(feed, hq, today)
     log["history_changed"] = update_history(hist, feed) if feed is not None else 0
 
     older = load(os.path.join(DATA, "older-trips.json"), {})

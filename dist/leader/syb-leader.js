@@ -3,11 +3,12 @@
   update themselves. Nothing on a leader page has to be retyped when a trip sells, ends or is added.
 
   Where the numbers come from
-    #syl-live   printed by Easol on every visit (product_search in the trips block): dates, link, spots left,
-                sold out, price and photo of every upcoming departure. Always current.
     <key>.json  dist/leaders/ in this repo, rebuilt twice a day from SYB HQ (which trips this leader leads,
                 trips led with a flag for each country, reviews that name them). No traveler numbers, on purpose.
-                See scripts/build-leaders.py.
+                See scripts/build-leaders.py. The trips a page shows always come from here.
+    calendar    the full trip calendar (/calendar?part=all), read in the background: spots left, sold out,
+                price, link and photo of every departure. It only dresses the cards; if it cannot be read the
+                cards still show, without spots and prices.
   The block HTML holds the same content as of the day it was saved, so the page still reads right if
   the JSON cannot load.
 */
@@ -40,21 +41,28 @@
   function iso(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
 
   /* ---------- live departures ----------
-     Read in the background from the full calendar (/calendar), which prints every departure as a data card
-     (article.sc-card: data-name, data-s, data-e, data-url, data-left, data-st, data-price, data-img). The leader
-     page itself prints nothing from Easol, so it opens fast; the cards saved in the block show until this lands.
-     A page that prints its own list (#syl-live) is read first. */
+     Read in the background from the full calendar. Every departure is a data card with data-name, data-s,
+     data-e, data-url, data-trip (its trip page), data-left, data-st, data-price and data-img: article.sc-card
+     on /calendar?part=all (all of them), i.cbd in #cbdata on /calendar itself (only the first screen, since the
+     list design went live on Nov 17 2026). Until Dec 2 2026 this read /calendar for article.sc-card alone,
+     found none after that swap, and so never redrew the trips: every page was stuck on the cards saved in its
+     block (Jill's said she had no trips while HQ had her on two). The leader page itself prints nothing from
+     Easol, so it opens fast; the cards saved in the block show until this lands. A page that prints its own
+     list (#syl-live) is read first. */
   function addLive(m, o) {
     if (!o.name || !o.start) return;
-    m[norm(o.name) + '|' + o.start] = o;
+    var k = norm(o.name) + '|' + o.start;
+    if (m[k]) return;                 // the same departure printed in both card formats
+    m[k] = o;
     (m[norm(o.name)] = m[norm(o.name)] || []).push(o);
   }
+  function sitePath(u) { return String(u || '').replace(/^https?:\/\/(www\.)?surfyogabeer\.com/, ''); }
   function liveFrom(doc) {
     var m = {}, n = 0;
     Array.prototype.forEach.call(doc.querySelectorAll('#syl-live i'), function (i) {
       var r = i.getAttribute('data-r');
       addLive(m, {
-        name: i.getAttribute('data-n'), start: i.getAttribute('data-d'), end: '', url: i.getAttribute('data-u') || '',
+        name: i.getAttribute('data-n'), start: i.getAttribute('data-d'), end: '', url: i.getAttribute('data-u') || '', page: '',
         left: r === '' || r == null ? null : +r, soldOut: i.getAttribute('data-so') === '1',
         price: i.getAttribute('data-p') || '', img: i.getAttribute('data-img') || '',
         imgs: (i.getAttribute('data-imgs') || '').split('|').filter(Boolean),
@@ -62,12 +70,12 @@
       });
       n++;
     });
-    Array.prototype.forEach.call(doc.querySelectorAll('article.sc-card[data-s]'), function (a) {
+    Array.prototype.forEach.call(doc.querySelectorAll(CARDS), function (a) {
       if (a.getAttribute('data-enq') === 'true') return;
       var l = a.getAttribute('data-left');
       addLive(m, {
         name: a.getAttribute('data-name'), start: a.getAttribute('data-s'), end: a.getAttribute('data-e') || '',
-        url: (a.getAttribute('data-url') || '').replace(/^https?:\/\/(www\.)?surfyogabeer\.com/, ''),
+        url: sitePath(a.getAttribute('data-url')), page: sitePath(a.getAttribute('data-trip')),
         left: l === '' || l == null ? null : +l, soldOut: a.getAttribute('data-st') === 'out',
         price: a.getAttribute('data-price') || '', img: a.getAttribute('data-img') || '', imgs: [], dur: 0
       });
@@ -75,25 +83,34 @@
     });
     return n ? m : null;
   }
-  var LIVE_KEY = 'syl_live_v2';
+  var CARDS = 'article.sc-card[data-s], i.cbd[data-s]';
+  var LIVE_KEY = 'syl_live_v3';
+  var LIVE_URLS = ['/calendar?part=all', '/calendar'];   // every departure first; the calendar page itself if that fails
   function getLive(root) {
     var here = liveFrom(document);
     if (here) return Promise.resolve(here);
-    var url = (root && root.getAttribute('data-live')) || '/calendar';
+    var own = root && root.getAttribute('data-live');
+    var urls = own ? [own].concat(LIVE_URLS) : LIVE_URLS;
     try {
       var c = JSON.parse(sessionStorage.getItem(LIVE_KEY) || 'null');
-      if (c && c.u === url && Date.now() - c.t < 15 * 60e3) return Promise.resolve(liveFrom(new DOMParser().parseFromString(c.h, 'text/html')));
+      if (c && urls.indexOf(c.u) > -1 && Date.now() - c.t < 15 * 60e3) {
+        var kept = liveFrom(new DOMParser().parseFromString(c.h, 'text/html'));
+        if (kept) return Promise.resolve(kept);
+      }
     } catch (e) {}
-    return fetch(url, { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
-      if (!t) return null;
-      // keep only what is read: the #syl-live list, and each calendar card's own tag (its data, not its markup)
-      var parts = $$('#syl-live, article.sc-card[data-s]', new DOMParser().parseFromString(t, 'text/html'))
-        .map(function (e) { return e.cloneNode(e.id === 'syl-live').outerHTML; });
-      if (!parts.length) return null;
-      var h = parts.join('');
-      try { sessionStorage.setItem(LIVE_KEY, JSON.stringify({ t: Date.now(), u: url, h: h })); } catch (e) {}
-      return liveFrom(new DOMParser().parseFromString(h, 'text/html'));
-    }).catch(function () { return null; });
+    function from(k) {
+      if (k >= urls.length) return Promise.resolve(null);
+      return fetch(urls[k], { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+        // keep only what is read: the #syl-live list, and each calendar card's own tag (its data, not its markup)
+        var parts = t ? $$('#syl-live, ' + CARDS, new DOMParser().parseFromString(t, 'text/html'))
+          .map(function (e) { return e.cloneNode(e.id === 'syl-live').outerHTML; }) : [];
+        if (!parts.length) return from(k + 1);
+        var h = parts.join('');
+        try { sessionStorage.setItem(LIVE_KEY, JSON.stringify({ t: Date.now(), u: urls[k], h: h })); } catch (e) {}
+        return liveFrom(new DOMParser().parseFromString(h, 'text/html'));
+      }).catch(function () { return from(k + 1); });
+    }
+    return from(0);
   }
   // strict: same trip within 3 days only. Otherwise a long program also matches a date inside it: HQ lists the
   // Academy under a leader's own week (Dec 1 to 6) while Easol sells it as one departure (Nov 4 to Jan 31).
@@ -106,6 +123,18 @@
     if (near[0] || strict) return near[0] || null;
     var d = day(start);
     return all.filter(function (o) { return o.end && day(o.start) <= d && day(o.end) >= d; })[0] || null;
+  }
+  // The departure for one of the leader's trips: by name and start (findLive), else the departure that starts the
+  // same day on the same trip page (a trip HQ added before its first booking can carry another name).
+  function liveFor(live, u) {
+    var lv = findLive(live, u.trip, u.start);
+    if (lv || !live || !u.page) return lv;
+    for (var k in live) {
+      if (k.indexOf('|') < 0) continue;
+      var o = live[k];
+      if (o.start === u.start && o.page && (o.page.indexOf(u.page) === 0 || u.page.indexOf(o.page) === 0)) return o;
+    }
+    return null;
   }
   function money(p) { return String(p || '').replace(/\.00(?=\D*$)/, '').replace(/\s?USD$/, ''); }
   // A photo for a trip card that no other part of the page already shows: the departure's own photo, then
@@ -249,16 +278,24 @@
     setTripsHead(general, data.first);
     if (general) {
       if (!box.hasAttribute('data-general')) { box.setAttribute('data-general', ''); }
-      refreshGeneral(box, live);
+      if (live) refreshGeneral(box, live);
+      else box.setAttribute('data-n', $$('.syl-poster', box).filter(function (a) { return !a.hidden; }).length);
       return;
     }
     box.removeAttribute('data-general');
     var used = pageImages(), keep = savedPhotos(box, used);
     box.innerHTML = list.map(function (u) {
-      var lv = findLive(live, u.trip, u.start);
-      return poster(u, lv, t0, keep[norm(u.trip) + '|' + u.start] || pickImg(live, u.trip, lv, used));
+      var lv = liveFor(live, u);
+      if (lv && lv.start === u.start && lv.end && lv.end !== u.end) u = withEnd(u, lv.end);   // the booking page's dates
+      return poster(u, lv, t0, keep[norm(u.trip) + '|' + u.start] || pickImg(live, lv ? lv.name : u.trip, lv, used));
     }).join('');
     box.setAttribute('data-n', list.length);
+  }
+  function withEnd(u, end) {
+    var o = {};
+    for (var k in u) if (Object.prototype.hasOwnProperty.call(u, k)) o[k] = u[k];
+    o.end = end;
+    return o;
   }
   // The trip cards saved in the block: same live data, without the JSON
   function tidyStatic(live) {
@@ -698,10 +735,11 @@
     var key = root && root.getAttribute('data-leader');
     var liveP = getLive(root);
     liveP.then(function (live) {
-      if (!live) return;
-      tidyStatic(live);
+      // how many departures the calendar gave (none = it could not be read), for anyone checking the page
+      document.documentElement.setAttribute('data-syl-live', live ? Object.keys(live).filter(function (k) { return k.indexOf('|') > -1; }).length : 'none');
+      tidyStatic(live);                 // without the calendar this still takes trips that have ended off the saved cards
       var gb = $('.syl [data-trips][data-general]');
-      if (gb) refreshGeneral(gb, live);
+      if (gb && live) refreshGeneral(gb, live);
     });
     if (!key) return;
     var own = root.getAttribute('data-feed');
@@ -713,7 +751,7 @@
       [renderLede, renderLed, renderReviews].forEach(function (f) { try { f(data); } catch (e) { if (window.console) console.warn('syb-leader', e); } });
       document.documentElement.setAttribute('data-syl-feed', data.built || 'ok');
       return liveP.then(function (live) {
-        if (!live) return;   // no live departures: keep the cards saved in the block (they have photos and links)
+        // the trips always follow the data file (SYB HQ), with or without the calendar's spots, prices and photos
         try { renderTrips(data, live); } catch (e) { if (window.console) console.warn('syb-leader', e); }
       });
     });

@@ -13,8 +13,8 @@
   const enc = slug => encodeURIComponent(slug);
   const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-  /* cdnSha (optional): pin CSS/JS to an older commit. jsDelivr refuses newer commits of this repo
-     (over its 50MB limit), so pass the last commit that changed dist/leader/ (f6b305b as of Nov 14 2026). */
+  /* cdnSha (optional): pin CSS/JS to another commit. Always give jsDelivr the FULL 40-character commit: on Dec 2 2026
+     the full sha of a same-day commit served fine, while a 7-character one answered with a different, older file. */
   function setPin(sha, cdnSha) {
     SHA = sha;
     CDN = 'https://cdn.jsdelivr.net/gh/mantas-crypto/syb-widgets@' + (cdnSha || sha) + '/dist/leader/';
@@ -135,6 +135,46 @@
     return slug + ' ' + log.join(' ');
   }
 
+  async function embedCode(bid) {
+    const d = await parse('/admin/site_builder/sites/' + SID + '/blocks/' + bid);
+    const el = d.querySelector('[name="variable_form[embed_code]"]');
+    if (!el) throw new Error('no embed field on block ' + bid);
+    return el.getAttribute('value') || el.value || '';
+  }
+
+  async function headCode(slug) {
+    const d = await parse('/admin/site_builder/sites/' + SID + '/pages/' + enc(slug) + '/head_html');
+    const ta = d.querySelector('[name="block_page[head_html]"]');
+    if (!ta) throw new Error('no head_html field for ' + slug);
+    return ta.value || '';
+  }
+
+  /* Bring one page up to the pinned commit without touching its photos or words (added Dec 2 2026): the trips
+     block is saved again from the repo, and the CSS link in the hero and the script in the Inject code are
+     re-pinned in place. deploy() saves every block from the repo, which also re-picks the reel photos. */
+  async function repin(slug, key) {
+    if (!SHA) throw new Error('setPin first');
+    const PIN = /syb-widgets@[0-9a-f]{7,40}\/dist\/leader\//g;
+    const to = 'syb-widgets@' + CDN.split('syb-widgets@')[1];
+    const fs = await files(key);
+    const bl = await blocks(await pageId(slug));
+    const log = [];
+    const trips = bl.find(x => x.name === NAMES[1]);
+    if (!trips) throw new Error('no trips block on ' + slug);
+    const t = await saveEmbed(trips.id, fs['2-trips.html']);
+    log.push('trips:' + (t.ok ? 'ok' : 'FAIL ' + t.status));
+    const hero = bl.find(x => x.name === NAMES[0]);
+    if (hero) {
+      const cur = await embedCode(hero.id), next = cur.replace(PIN, to);
+      if (next !== cur) { const h = await saveEmbed(hero.id, next); log.push('css:' + (h.ok ? 'ok' : 'FAIL ' + h.status)); }
+      else log.push('css:' + (cur.includes(to) ? 'already' : 'NO PIN'));
+    }
+    const head = await headCode(slug), nh = head.replace(PIN, to);
+    if (nh !== head) { const r = await saveHead(slug, nh); log.push('js:' + (r.ok ? 'ok' : 'FAIL ' + r.status)); }
+    else log.push('js:' + (head.includes(to) ? 'already' : 'NO PIN'));
+    return slug + ' ' + log.join(' ');
+  }
+
   /* pages list rows: {name, slug, href, published} */
   async function pages() {
     const d = await parse('/admin/sites/' + SID + '/pages');
@@ -159,5 +199,6 @@
     return r.status + ' ' + path + ' -> ' + target;
   }
 
-  window.SYN = { SID, FILES, NAMES, setPin, token, norm, parse, files, pageId, blocks, saveEmbed, saveHead, rename, hide, addEmbed, deploy, pages, publish, redirect, sleep };
+  window.SYN = { SID, FILES, NAMES, setPin, token, norm, parse, files, pageId, blocks, saveEmbed, saveHead, rename, hide, addEmbed, deploy,
+    embedCode, headCode, repin, pages, publish, redirect, sleep };
 })();
