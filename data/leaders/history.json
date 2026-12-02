@@ -2462,6 +2462,19 @@
    "status": "NOT LAUNCHED",
    "ran": false
   },
+  "New Zealand '27": {
+   "start": "2027-11-28",
+   "end": "2027-12-06",
+   "trip": "Kiwibunga",
+   "dest": "New Zealand",
+   "ran": false,
+   "leaders": [
+    "Lauren S.",
+    "Juliana T."
+   ],
+   "kind": "trip",
+   "status": "LIVE"
+  },
   "Nicaragua SURF YOGA BEER (w ACADEMY) '27": {
    "trip": "Nicaragua SURF YOGA BEER (w ACADEMY)",
    "start": "2027-11-30",
