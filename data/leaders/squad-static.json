@@ -508,38 +508,38 @@
     {
      "c": "Hi, I’m Dan.",
      "pos": "50% 30%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjMzZGNiNzNhLTFmZDItNDhkMy1iNmZlLTI1YjI0N2RlNThhZSIsInB1ciI6ImJsb2JfaWQifX0=--4adc9eaaeca099e3533f532cee6407bd72dc4715/Dan2.webp",
-     "alt": "Dan Brown, SYB trip leader"
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjA5ZDZiZWY2LTgxNTgtNDMyNC1hZTgyLWI5MmY0NjY2ZGUyNSIsInB1ciI6ImJsb2JfaWQifX0=--3e67808c02ff42e3f628d6c98d6e5b5d3bf5e2ca/syb-dan-hi.jpg",
+     "alt": "Dan Brown in a white linen shirt on a terrace by the sea at sunset"
     },
     {
-     "c": "SYB in Nicaragua",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjRkMmFjYzlhLTkxMGMtNGE1OC04MTY0LTEwMWMwMDNiOGU5ZCIsInB1ciI6ImJsb2JfaWQifX0=--43113853377ad29157517fdd5919e3d33b394118/nica-classic-08.jpg",
-     "alt": "SYB trip photo, Nicaragua"
+     "c": "First trip: Croatia",
+     "pos": "52% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjE5NmQzMGE1LWU4MmQtNGUxNC1iNzI2LWVkZWY3NzRlMmU3OSIsInB1ciI6ImJsb2JfaWQifX0=--9bf8fa351646459df0418c51408e2cee1d4abc33/syb-dan-croatia.jpg",
+     "alt": "Dan in a headband and sunglasses throwing a shaka by the water in Croatia"
     },
     {
-     "c": "SYB in Croatia",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImM3YjM4YmY0LWFiOGYtNGZkMy1iZmQ5LTc3ZjlmNDgzNjJjNiIsInB1ciI6ImJsb2JfaWQifX0=--d45d987cbe4b723c427bddfcd1bd3a4cdf119a4d/croatia-08.jpg",
-     "alt": "SYB trip photo, Croatia"
+     "c": "Chamonix All-Star",
+     "pos": "45% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjM1NGUyY2Q3LTdmYmItNGVhOS04ZDgyLTYwYjlhYzhlZGVjMiIsInB1ciI6ImJsb2JfaWQifX0=--ca505da103ee63b2168f7514214e7b1c1fde18a6/syb-dan-chamonix.jpg",
+     "alt": "Dan in an SYB shirt with his arms up in a packed bar in Chamonix"
     },
     {
-     "c": "SYB in Bali, Indonesia",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQzMjAxNzkxLTRiNTgtNDFlMC1iNjAwLTYzZTRiOGYzNDVkMiIsInB1ciI6ImJsb2JfaWQifX0=--979b12447414e5e2e661656bb1b31a8f6f948b0b/bali-12.jpg",
-     "alt": "SYB trip photo, Bali, Indonesia"
+     "c": "Ireland",
+     "pos": "50% 30%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjA5MzBkYTNjLTViNzEtNDkyYi05M2E3LWIwZjI2OWY3N2NhYyIsInB1ciI6ImJsb2JfaWQifX0=--4f53aece433eef01eadae8e95baed19f6038d88e/syb-dan-ireland.jpg",
+     "alt": "Dan dressed up in a waistcoat on the Ireland trip"
     },
     {
-     "c": "SYB in Nicaragua",
+     "c": "Nicaragua",
      "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQzYWFjNWFhLTlhYmItNDU0ZC1iZjM1LWM2N2M5ZmE1MWJhMiIsInB1ciI6ImJsb2JfaWQifX0=--4a9bce7c8452b6bad9ee15dde23a5e1a16d982c8/nica-classic-16.jpg",
-     "alt": "SYB trip photo, Nicaragua"
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjcyYWY5Y2ZlLTRjYjktNGUxMS05MTFkLTZhMjMwNTg2MDZlOCIsInB1ciI6ImJsb2JfaWQifX0=--abd83ebca0f83545b60b048e9dda119bfa981764/syb-dan-nicaragua.jpg",
+     "alt": "Dan in an SYB tank top on horseback in Nicaragua"
     },
     {
-     "c": "SYB in Croatia",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImU3NGRlMzFlLWIwOWUtNGIyNi1iNmNlLWNmMDI0OTY5MmUwYSIsInB1ciI6ImJsb2JfaWQifX0=--d59e827b77e38043b76b58c6fe00c7457b5806f9/croatia-15.jpg",
-     "alt": "SYB trip photo, Croatia"
+     "c": "See ya on the next trip!",
+     "pos": "50% 35%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjJhZTBiYTBiLWI2ODItNGFjNS1iOTkyLWQ4NDYzOTRlNGIwOSIsInB1ciI6ImJsb2JfaWQifX0=--6ad57e5ea8a6109fb83ad5cb93c87085a1a1e688/syb-dan-see-ya.jpg",
+     "alt": "Dan winking over a spritz with a striped straw"
     }
    ],
    "short": "Dan"
@@ -797,15 +797,9 @@
      "alt": "Jill Mercer, SYB trip leader"
     },
     {
-     "c": "Nicaragua",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjQ2OTM0ODQyLWJiMWEtNGFlZi05OTFjLTUxNmNkMTRmMzI0YSIsInB1ciI6ImJsb2JfaWQifX0=--282021fd6f0bd32ea0187c942fb5fd50f98baed0/nica-nye-11.jpg",
-     "alt": "SYB trip photo, Nicaragua"
-    },
-    {
      "c": "Chamonix, French Alps",
      "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjcwNmJhMzllLWNhZGYtNDY1OC1iMzI2LThhYWFkMjBkZGQ2YyIsInB1ciI6ImJsb2JfaWQifX0=--8185f602838567d7e0ec577631c25e439de906b4/cx-15.jpg",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjBlM2FjMmFmLTZiYjctNDc4OS05YWE4LWM2ZmFlM2Q4Nzc1MyIsInB1ciI6ImJsb2JfaWQifX0=--893cf3be5f83a2bd5c35ff05b631f3542f0d3504/cx-12.jpg",
      "alt": "SYB trip photo, Chamonix, French Alps"
     },
     {
@@ -815,16 +809,22 @@
      "alt": "SYB trip photo, Turkey"
     },
     {
+     "c": "Nicaragua",
+     "pos": "50% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImU2OGU2MTZhLTA5NjUtNGM4OC04MzBjLWI1NTU3ZDI4MGM1MCIsInB1ciI6ImJsb2JfaWQifX0=--f178f3574da3baecf87e7ea6c56a50bf4d7cfd4b/nica-nye-09.jpg",
+     "alt": "SYB trip photo, Nicaragua"
+    },
+    {
      "c": "Greece",
      "pos": "50% 40%",
      "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjM1YjRjMmE3LTA0MjUtNGZlNC05ZjFiLTgzMzI4NTViY2RhMiIsInB1ciI6ImJsb2JfaWQifX0=--a5cdc82aa0affc045fdaaab94d541c4701047418/syb-greece-toga-night.jpg",
      "alt": "SYB trip photo, Greece"
     },
     {
-     "c": "Nicaragua",
+     "c": "Chamonix, French Alps",
      "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjA1MDU5YzY0LTMyMjktNDJjNi1iZWFlLTY5NmYxYmUyYjY3NiIsInB1ciI6ImJsb2JfaWQifX0=--b8fb3e0562c8c3c057536aaee93ae7a3469a3864/nica-nye-10.jpg",
-     "alt": "SYB trip photo, Nicaragua"
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjcwNmJhMzllLWNhZGYtNDY1OC1iMzI2LThhYWFkMjBkZGQ2YyIsInB1ciI6ImJsb2JfaWQifX0=--8185f602838567d7e0ec577631c25e439de906b4/cx-15.jpg",
+     "alt": "SYB trip photo, Chamonix, French Alps"
     }
    ],
    "short": "Jill"
@@ -907,39 +907,51 @@
    "story": [
     {
      "c": "Hi, I’m Lauren.",
-     "pos": "50% 30%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQzYTExMTNjLThlNWMtNDBiZi1iM2M0LWVhODRjNjg2ZTM4MyIsInB1ciI6ImJsb2JfaWQifX0=--66ccd5d311efa4ce3b2598209fd14981d887d794/LaurenSmith.webp",
-     "alt": "Lauren Smith, SYB trip leader"
-    },
-    {
-     "c": "Japan",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjY0Y2NmYjAyLTVjNzQtNDA5OS1iNzdiLWY0ZDU2YThhODQ4OCIsInB1ciI6ImJsb2JfaWQifX0=--7c4255091fca1dd938700704bcfea3a05fd37ade/japan-06.jpg",
-     "alt": "SYB trip photo, Japan"
+     "pos": "50% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImFlYWJkYjhjLTc2ZWItNGNhMi1iY2Q5LTVlZTdmNDczNGVhMSIsInB1ciI6ImJsb2JfaWQifX0=--e5b1cf6a131623362921fcb20943a18ca2c39083/syb-lauren-nicaragua-lookout.jpg",
+     "alt": "Lauren smiling on a lookout over the bay in San Juan del Sur, Nicaragua"
     },
     {
      "c": "Dolomites, Italy",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQ0OTRjYmUzLTkwZWItNGNhNS1hOWFhLWI0ZDMxMjY0NmQ3MCIsInB1ciI6ImJsb2JfaWQifX0=--75067d970ba567e20630f45de698cde90fac89dd/dolomites-09.jpg",
-     "alt": "SYB trip photo, Dolomites, Italy"
+     "pos": "62% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImU3NWU0YTEwLWRiMGMtNGExZS04M2Q5LTU5MDFjNTkzMzJjZSIsInB1ciI6ImJsb2JfaWQifX0=--6da4514131f5a3826a23afae3ae11acf365c3080/syb-lauren-dolomites-seceda.jpg",
+     "alt": "Lauren with her backpack on the Seceda ridge in the Dolomites"
     },
     {
-     "c": "Chamonix, French Alps",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjNiNDc3MGRhLWIyMDItNDc3OC1hNTdlLTE1NTRjODM1YjM3ZSIsInB1ciI6ImJsb2JfaWQifX0=--b1d5edec3e0626e9acb9b6bfd0c79cce56746dca/cx-04.jpg",
-     "alt": "SYB trip photo, Chamonix, French Alps"
+     "c": "Après ski",
+     "pos": "40% 35%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjllMDhkZjQ2LWZhYmItNDM1ZC04ZjA2LWVkMGZhM2FjMTY3NiIsInB1ciI6ImJsb2JfaWQifX0=--d1acf3c25f9902c720bc6b11d6be8173d4328904/syb-lauren-apres-ski.jpg",
+     "alt": "Lauren in a bright ski suit raising a drink at an après ski party"
     },
     {
      "c": "Nicaragua",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjVhY2Q1ZTVlLWRlODgtNDJmMy04NzUxLTNlNGY0NTljYjc0OSIsInB1ciI6ImJsb2JfaWQifX0=--922e964196291b5f5ee86de967bac7d52450b931/syb-nye-beach-games.jpg",
-     "alt": "SYB trip photo, Nicaragua"
+     "pos": "55% 55%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImY5OWIzMjlhLTA3MTEtNGIzYi04NGE3LTBiNjZhMmI2ZTM5ZSIsInB1ciI6ImJsb2JfaWQifX0=--d595356462f362b390da6df11688521e27b23575/syb-lauren-nicaragua-surf.jpg",
+     "alt": "Lauren riding a wave in an SYB Nicaragua rash guard"
     },
     {
-     "c": "Japan",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjE4Y2FmMGFiLTRkMjYtNDEwOC04YTJhLTg4ZTQ4M2E1OWRmZSIsInB1ciI6ImJsb2JfaWQifX0=--2eac71b1fc16f9cbbab87ad2279219fe9e15e24a/japan-10.jpg",
-     "alt": "SYB trip photo, Japan"
+     "c": "Powder day",
+     "pos": "55% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImZmNDI0ZTAzLTY3NzgtNDdmMS1iZjc5LWE5YTdiZTdmOGQ4YSIsInB1ciI6ImJsb2JfaWQifX0=--574157366a9f5afb09dfae037b57b11d78e6ca96/syb-lauren-powder.jpg",
+     "alt": "Lauren skiing through deep powder"
+    },
+    {
+     "c": "Beach workouts",
+     "pos": "50% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjhhMGI2ZGFkLWVlOTUtNDM0OS1iYTMwLTU5M2Q3NWU3M2E4ZiIsInB1ciI6ImJsb2JfaWQifX0=--de8c0d7710512229d3d69f9497fffd1fd4b5515b/syb-lauren-beach-workout.jpg",
+     "alt": "Lauren squatting with the crew in a beach workout"
+    },
+    {
+     "c": "Dolomites, Italy",
+     "pos": "50% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjYwM2Y0MzQ5LWUyZTgtNGYzNy1hZDlkLTBhYWYwZGJlNGU5OCIsInB1ciI6ImJsb2JfaWQifX0=--cb96f00cead723f00375253c84da5f5190567248/syb-lauren-dolomites-hike.jpg",
+     "alt": "Lauren in an SYB top on a rocky trail in the Dolomites"
+    },
+    {
+     "c": "New Year’s Eve",
+     "pos": "55% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjlhMDlhNGJiLTJkZjYtNGI0MS1hNGVmLWRjYTE5NjgxMTcwYyIsInB1ciI6ImJsb2JfaWQifX0=--cb9b94d20635a174c180e215538cb02f966353e0/syb-lauren-nye.jpg",
+     "alt": "Lauren laughing on the dance floor at an SYB New Year’s Eve party"
     }
    ],
    "short": "Lauren"
@@ -1183,7 +1195,7 @@
     "Catenac."
    ],
    "page": "/trip-leaders/sarahcat",
-   "label": "Trip leader",
+   "label": "Senior trip leader",
    "tags": [
     "lead"
    ],
@@ -1195,38 +1207,50 @@
     {
      "c": "Hi, I’m Sarah Cat.",
      "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImI1YTg5MzUzLTY3YTItNDU4OS1iMTBiLTI5ZTJiOTA0ZDcyYiIsInB1ciI6ImJsb2JfaWQifX0=--02b0d0f8c038667c9b255d1671a498a24bdac1e9/SarahCat.webp",
-     "alt": "Sarah Catenac, SYB trip leader"
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjU1MGY5ZDgwLTE2NzktNDc0MC1iMWZkLWVmNjUwM2U4ZTJlMyIsInB1ciI6ImJsb2JfaWQifX0=--0e138cd5abb1e50951d7509cb9e0e8dd93660441/syb-sarahcat-profile.jpg",
+     "alt": "Sarah Catenac, SYB senior trip leader, posing on a wooden lookout with the Dolomites behind her"
+    },
+    {
+     "c": "Amalfi Coast, Italy",
+     "pos": "50% 60%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImNmM2FkMTliLTllN2YtNGNkZS04NWNiLWYzNGY4NDQ0ZDRmNCIsInB1ciI6ImJsb2JfaWQifX0=--e14070c98c10cd45cf21897f2fa273ecbe3c1877/syb-sarahcat-amalfi.jpg",
+     "alt": "Sarah and the crew on a boat in front of Positano"
+    },
+    {
+     "c": "Croatia",
+     "pos": "50% 30%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImM2YzYwNGJlLWJiMzUtNDc5Zi04NWFlLTE0ZDIyMDZkNjczOCIsInB1ciI6ImJsb2JfaWQifX0=--c6c7a86d50f44b4006d03b0fe0a5c900b3566b8d/syb-sarahcat-croatia-1.jpg",
+     "alt": "Sarah up on shoulders in the sea in Croatia, arms in the air"
+    },
+    {
+     "c": "Croatia",
+     "pos": "50% 30%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Ijg1NjA1M2QyLWNlZWEtNDY1OS05ZjJhLTVjYzg4NjU1NDUzYiIsInB1ciI6ImJsb2JfaWQifX0=--0ac8245ea4d171544793bace2b1fd32bca7cc9fe/syb-sarahcat-croatia-2.jpg",
+     "alt": "Sarah and friends climbing the rigging of a boat in Croatia"
+    },
+    {
+     "c": "Dolomites, Italy",
+     "pos": "50% 60%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjEzYzA0N2ZiLWFhYWQtNDg3Mi1iMzU1LTllNjQyYTcwN2Q3OSIsInB1ciI6ImJsb2JfaWQifX0=--245e3f78775b45381726b8c8318c7682c5fbe92b/syb-sarahcat-dolomites.jpg",
+     "alt": "Sarah’s crew cheering under a rock tower in the Dolomites"
+    },
+    {
+     "c": "Morocco",
+     "pos": "50% 30%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImYzZjA4MDQ4LTk4ZGEtNDAwYi05OWE4LWEzYmJlOGUyMzAzMiIsInB1ciI6ImJsb2JfaWQifX0=--b296f80c5dc435dd3f4049879867883d39f7d017/syb-sarahcat-morocco.jpg",
+     "alt": "Sarah standing on a quad bike in the Agafay desert, Morocco"
+    },
+    {
+     "c": "Nicaragua",
+     "pos": "50% 50%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjhhNjdiNDFmLWNhZTctNDg2OC1iNDk1LTEyMjljNDVlNjE3MiIsInB1ciI6ImJsb2JfaWQifX0=--eb389a20264233c34e4c4de6e16add51da436956/syb-sarahcat-nicaragua-1.jpg",
+     "alt": "Sarah and friends in the sea at sunset in Nicaragua"
     },
     {
      "c": "Nicaragua",
      "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Ijg2ZjkyNTc5LTI1NmQtNDNlYS1hMWI2LTMwNzI5NWQ1ZTVmNCIsInB1ciI6ImJsb2JfaWQifX0=--95c02553c0aa1f6749f787f4c7c5b51cbb8f201a/nica-classic-13.jpg",
-     "alt": "SYB trip photo, Nicaragua"
-    },
-    {
-     "c": "Egypt",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjYyNGJkZWU1LTcwMTQtNGI5YS1iNjJiLTJlZTVlN2Y4YjczOSIsInB1ciI6ImJsb2JfaWQifX0=--187b603c90c3b5ab528a675b4c9d2d23879d44e7/egypt-08.jpg",
-     "alt": "SYB trip photo, Egypt"
-    },
-    {
-     "c": "Amalfi Coast, Italy",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjYyZmNjMmIxLWY0ZjEtNDliMy05OTQwLTMxODI3ZmQ5YWI5YSIsInB1ciI6ImJsb2JfaWQifX0=--f02caa399156e07fa217c35ceea805838d42ee74/am-07.jpg",
-     "alt": "SYB trip photo, Amalfi Coast, Italy"
-    },
-    {
-     "c": "Dolomites, Italy",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImVkMDk0ZjQwLTRkOGYtNDBlYy05NzE2LTkyNWVkODFmMzc0ZCIsInB1ciI6ImJsb2JfaWQifX0=--4c77a13cf1245207457f1d7dd98ef49c492cb11e/syb-dl26-083.jpg",
-     "alt": "SYB trip photo, Dolomites, Italy"
-    },
-    {
-     "c": "Belize",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImE5N2Y2MjJlLTYxNzEtNDM2Yy1hYTQzLWY3MWUxZTVlNmMzNyIsInB1ciI6ImJsb2JfaWQifX0=--3c4a90da6ff161fd89e1b4e7dc1c88fc93a1bd29/belize-04.jpg",
-     "alt": "SYB trip photo, Belize"
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjhjNTYxNGY0LWU5YjgtNDc4Yi05Nzk0LTIzZDYzNjdlMDhiMSIsInB1ciI6ImJsb2JfaWQifX0=--18f19a6409f73be836ea993d4a9afd4ea57f4a73/syb-sarahcat-nicaragua-2.jpg",
+     "alt": "Sarah surfing a wave in Nicaragua"
     }
    ],
    "short": "Sarah Cat"
@@ -2028,9 +2052,9 @@
     "hq"
    ],
    "city": "New York City",
-   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQ4MzA3NDU0LTAxODgtNDk1NC1iMTdhLTU4M2JhMzEwYTIyMyIsInB1ciI6ImJsb2JfaWQifX0=--5413d07995965058490cecd8917d3ffd68369690/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/SaraBalaban.webp",
-   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQ4MzA3NDU0LTAxODgtNDk1NC1iMTdhLTU4M2JhMzEwYTIyMyIsInB1ciI6ImJsb2JfaWQifX0=--5413d07995965058490cecd8917d3ffd68369690/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/SaraBalaban.webp",
-   "pos": "50% 40%"
+   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImZkOGM4Mjk3LWM4ZGUtNGU2ZS05Y2MwLWVmNDRjOTA1N2QxNiIsInB1ciI6ImJsb2JfaWQifX0=--67582a4412537fae536dd2074a6e29f2fff85ab4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/syb-sara-gala.jpg",
+   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImZkOGM4Mjk3LWM4ZGUtNGU2ZS05Y2MwLWVmNDRjOTA1N2QxNiIsInB1ciI6ImJsb2JfaWQifX0=--67582a4412537fae536dd2074a6e29f2fff85ab4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/syb-sara-gala.jpg",
+   "pos": "50% 30%"
   },
   {
    "key": "danielle",

@@ -164,12 +164,11 @@
    "url": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjYzMmExZGU0LWFmMjAtNGY1MC1hMGExLWQwMTczOTdiOTlkZSIsInB1ciI6ImJsb2JfaWQifX0=--bc273452542df18d55d77bc2e41b41b8f77bf436/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxMTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--365b3f2384a392100e74e3b770bfec8374c83e7a/Mantas.jpg"
   },
   "sara": {
-   "uuid": "d8307454-0188-4954-b17a-583ba310a223",
-   "hex": "5413d07995965058490cecd8917d3ffd68369690",
-   "name": "SaraBalaban.webp",
-   "w": 944,
-   "h": 872,
-   "url": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQ4MzA3NDU0LTAxODgtNDk1NC1iMTdhLTU4M2JhMzEwYTIyMyIsInB1ciI6ImJsb2JfaWQifX0=--5413d07995965058490cecd8917d3ffd68369690/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTE0MCxudWxsXSwic2F2ZXIiOnsic3RyaXAiOnRydWUsInF1YWxpdHkiOjg1fX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--f94b0c5e7d9ccc4d00da4fb53ee6cd31cb74f94c/SaraBalaban.webp"
+   "uuid": "fd8c8297-c8de-4e6e-9cc0-ef44c9057d16",
+   "hex": "67582a4412537fae536dd2074a6e29f2fff85ab4",
+   "name": "syb-sara-gala.jpg",
+   "w": 1066,
+   "h": 1600
   },
   "santiago": {
    "uuid": "b24d66d3-6e6c-47b2-a871-41c68c00f0a2",
@@ -2181,7 +2180,8 @@
   "sara": {
    "slides": [
     {
-     "squad": true
+     "squad": true,
+     "pos": "55% 30%"
     },
     {
      "video": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjM1ODdkNzQxLTVlODktNDAzMC1hMTU5LTU1YTQ4NDMzYTEyZCIsInB1ciI6ImJsb2JfaWQifX0=--65ad5e28e59dcee8439ade17b7f6a435566fc158/sara-philippines-video.mp4",
@@ -2295,14 +2295,6 @@
      "cap": "Don’t think, just do",
      "alt": "Sara running out of the sea with her arms out",
      "pos": "50% 45%"
-    },
-    {
-     "uuid": "fd8c8297-c8de-4e6e-9cc0-ef44c9057d16",
-     "hex": "67582a4412537fae536dd2074a6e29f2fff85ab4",
-     "name": "syb-sara-gala.jpg",
-     "cap": "SYB gala night",
-     "alt": "Sara in a red dress in front of the SYB backdrop",
-     "pos": "55% 30%"
     }
    ],
    "hold_pool": true
