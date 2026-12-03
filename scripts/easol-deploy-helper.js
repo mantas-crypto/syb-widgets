@@ -22,10 +22,17 @@
     return { SHA, CDN, RAW };
   }
 
+  /* raw.githubusercontent.com failed from the admin tab on Dec 2 2026 ("Failed to fetch") while jsDelivr worked,
+     so a file that will not come from GitHub is read from jsDelivr at the same full commit. */
+  async function getFile(path) {
+    try { const r = await fetch(RAW + path, { cache: 'no-store' }); if (r.ok) return r; } catch (e) { /* fall through */ }
+    return fetch('https://cdn.jsdelivr.net/gh/mantas-crypto/syb-widgets@' + SHA + '/pages/leaders/' + path, { cache: 'no-store' });
+  }
+
   async function files(key) {
     const out = {};
     for (const f of FILES.concat(['head.html'])) {
-      const r = await fetch(RAW + key + '/' + f, { cache: 'no-store' });
+      const r = await getFile(key + '/' + f);
       if (!r.ok) throw new Error(key + '/' + f + ' ' + r.status);
       let t = await r.text();
       t = t.replace('@@CSS@@', CDN + 'syb-leader.min.css').replace('@@JS@@', CDN + 'syb-leader.min.js');
