@@ -2035,6 +2035,65 @@
     }
    ],
    "short": "Brycen"
+  },
+  {
+   "key": "jess",
+   "name": "Jess Bieda",
+   "first": "Jess",
+   "h1": [
+    "Jess",
+    "Bieda."
+   ],
+   "page": "/trip-leaders/jess",
+   "label": "Trip leader",
+   "tags": [
+    "lead"
+   ],
+   "city": "New York City",
+   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImI5YWZmMzg4LTBkMzEtNGZhYy05NjE1LTVkZjkxYmE0ZTc1MCIsInB1ciI6ImJsb2JfaWQifX0=--3290a6435fab593cc132cb21c0ed09d4791c3ab1/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/syb-leader-jess-portrait.jpg",
+   "avpos": "48% 20%",
+   "avzoom": 2,
+   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImI5YWZmMzg4LTBkMzEtNGZhYy05NjE1LTVkZjkxYmE0ZTc1MCIsInB1ciI6ImJsb2JfaWQifX0=--3290a6435fab593cc132cb21c0ed09d4791c3ab1/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/syb-leader-jess-portrait.jpg",
+   "pos": "50% 30%",
+   "story": [
+    {
+     "c": "Hi, I’m Jess.",
+     "pos": "50% 28%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImI5YWZmMzg4LTBkMzEtNGZhYy05NjE1LTVkZjkxYmE0ZTc1MCIsInB1ciI6ImJsb2JfaWQifX0=--3290a6435fab593cc132cb21c0ed09d4791c3ab1/syb-leader-jess-portrait.jpg",
+     "alt": "Jess Bieda smiling on a rock above the sea"
+    },
+    {
+     "c": "Chamonix, 2026",
+     "pos": "50% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjA2ZGY1NjUwLTgwN2UtNDMzZS1iZWZmLWVkYTliOTJmMzE2YyIsInB1ciI6ImJsb2JfaWQifX0=--2b32ac6712b0ab201a5c48ba540aa244cadb7d70/syb-leader-jess-chamonix-summit.jpg",
+     "alt": "Jess in an SYB jersey on a snowy summit above Chamonix, arms out"
+    },
+    {
+     "c": "Dolomites, 2024",
+     "pos": "50% 55%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImI3NjRhZGVjLWViZTMtNGE5MS1iMDAyLTExYjFkNGY5NjU4OCIsInB1ciI6ImJsb2JfaWQifX0=--9e78fa61de7cb474c14bba5b69240ef83352d2e4/syb-leader-jess-dolomites-meadow.jpg",
+     "alt": "Jess lying back in a Dolomites meadow, one arm up"
+    },
+    {
+     "c": "Chamonix, French Alps",
+     "pos": "50% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjcwNmJhMzllLWNhZGYtNDY1OC1iMzI2LThhYWFkMjBkZGQ2YyIsInB1ciI6ImJsb2JfaWQifX0=--8185f602838567d7e0ec577631c25e439de906b4/cx-15.jpg",
+     "alt": "SYB trip photo, Chamonix, French Alps"
+    },
+    {
+     "c": "Chamonix, French Alps",
+     "pos": "50% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjNiNDc3MGRhLWIyMDItNDc3OC1hNTdlLTE1NTRjODM1YjM3ZSIsInB1ciI6ImJsb2JfaWQifX0=--b1d5edec3e0626e9acb9b6bfd0c79cce56746dca/cx-04.jpg",
+     "alt": "SYB trip photo, Chamonix, French Alps"
+    },
+    {
+     "c": "Chamonix, French Alps",
+     "pos": "50% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImM2NDg5ODk4LTFlNWUtNDc5ZC05MTY1LTJiZjUyMDI3ZmQwYiIsInB1ciI6ImJsb2JfaWQifX0=--a3432cce258e879ec78fe3ea12187ed96f109b98/cx-09.jpg",
+     "alt": "SYB trip photo, Chamonix, French Alps"
+    }
+   ],
+   "short": "Jess"
   }
  ],
  "team": [

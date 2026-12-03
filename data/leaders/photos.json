@@ -265,6 +265,13 @@
    "w": 1140,
    "h": 1181,
    "url": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImUxZTFiMWViLTczOTgtNGZmOC04ZjlkLTJkYzE3NTQ2MjIxNiIsInB1ciI6ImJsb2JfaWQifX0=--50c448a2aa07b3cd11124353a46b95610d62f0a4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTE0MCxudWxsXSwic2F2ZXIiOnsic3RyaXAiOnRydWUsInF1YWxpdHkiOjg1fX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--f94b0c5e7d9ccc4d00da4fb53ee6cd31cb74f94c/Brycen1.webp"
+  },
+  "jess": {
+   "uuid": "b9aff388-0d31-4fac-9615-5df91ba4e750",
+   "hex": "3290a6435fab593cc132cb21c0ed09d4791c3ab1",
+   "name": "syb-leader-jess-portrait.jpg",
+   "w": 1080,
+   "h": 1920
   }
  },
  "about": {
@@ -344,6 +351,20 @@
    "name": "syb-leader-erin-about.webp",
    "w": 0,
    "h": 0
+  },
+  "jess": {
+   "uuid": "f0e42b30-d898-4a75-9444-ce315e363049",
+   "hex": "200d497c71db17f08bdebbcf5a66b27825bdccfe",
+   "name": "syb-leader-jess-dolomites-donkey.jpg",
+   "w": 1200,
+   "h": 1600
+  },
+  "jess-ring": {
+   "uuid": "b9aff388-0d31-4fac-9615-5df91ba4e750",
+   "hex": "3290a6435fab593cc132cb21c0ed09d4791c3ab1",
+   "name": "syb-leader-jess-portrait.jpg",
+   "w": 1080,
+   "h": 1920
   }
  },
  "erin": {
@@ -2705,6 +2726,33 @@
      "pos": "50% 35%"
     }
    ]
+  },
+  "jess": {
+   "slides": [
+    {
+     "squad": true,
+     "cap": "Hi, I’m Jess.",
+     "alt": "Jess Bieda smiling on a rock above the sea",
+     "pos": "50% 28%"
+    },
+    {
+     "uuid": "06df5650-807e-433e-beff-eda9b92f316c",
+     "hex": "2b32ac6712b0ab201a5c48ba540aa244cadb7d70",
+     "name": "syb-leader-jess-chamonix-summit.jpg",
+     "cap": "Chamonix, 2026",
+     "alt": "Jess in an SYB jersey on a snowy summit above Chamonix, arms out",
+     "pos": "50% 45%"
+    },
+    {
+     "uuid": "b764adec-ebe3-4a91-b002-11b1d4f96588",
+     "hex": "9e78fa61de7cb474c14bba5b69240ef83352d2e4",
+     "name": "syb-leader-jess-dolomites-meadow.jpg",
+     "cap": "Dolomites, 2024",
+     "alt": "Jess lying back in a Dolomites meadow, one arm up",
+     "pos": "50% 55%"
+    }
+   ],
+   "total": 6
   }
  },
  "ring": {
@@ -2713,6 +2761,11 @@
    "about": "meag",
    "pos": "53% 40%",
    "zoom": 1.55
+  },
+  "jess": {
+   "about": "jess-ring",
+   "pos": "48% 20%",
+   "zoom": 2
   }
  }
 }

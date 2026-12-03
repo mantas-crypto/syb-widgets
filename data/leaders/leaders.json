@@ -504,6 +504,19 @@
       ],
       "page": "/photographers/brycen",
       "added": "2026-10-19.2"
+    },
+    "jess": {
+      "name": "Jess Bieda",
+      "first": "Jess",
+      "feed": [
+        "Jess"
+      ],
+      "aliases": [
+        "Jess",
+        "Jess Bieda"
+      ],
+      "page": "/trip-leaders/jess",
+      "added": "2026-12-02"
     }
   }
 }

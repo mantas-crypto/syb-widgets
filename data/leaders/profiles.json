@@ -1373,6 +1373,42 @@
     "Photography",
     "Extreme sports"
    ]
+  },
+  "jess": {
+   "name": "Jess Bieda",
+   "first": "Jess",
+   "h1": [
+    "Jess",
+    "Bieda."
+   ],
+   "city": "New York City",
+   "ig": "jess_bieda_",
+   "chat": "nyc",
+   "title": "Strength Coach",
+   "bio": "A New York City strength coach who makes people hard to kill and comfortable being bad at new things. Dolomites 2024 alum, Chamonix 2026 skier and SYB Academy class of 2026.",
+   "qa": [
+    [
+     "How did you find SYB?",
+     "SYB started for me in the Dolomites in 2024, when one of my best friends (now a fellow leader) told me how magical her experience was.",
+     "real"
+    ],
+    [
+     "How did you end up leading?",
+     "I kicked off 2026 with Chamonix and decided to hop into SYB Academy!",
+     "real"
+    ],
+    [
+     "What do you do day to day?",
+     "I’m a private strength and performance coach, focused on making my clients hard to kill and comfortable being bad at new things.",
+     "real"
+    ]
+   ],
+   "chips": [
+    "Strength training",
+    "Performance coaching",
+    "Ski trips",
+    "Mountain hikes"
+   ]
   }
  },
  "city_chats": {
