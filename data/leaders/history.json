@@ -2321,9 +2321,7 @@
    "start": "2027-08-07",
    "end": "2027-08-14",
    "dest": "Turkey",
-   "leaders": [
-    "Sav C."
-   ],
+   "leaders": [],
    "kind": "trip",
    "status": "LIVE",
    "ran": true
