@@ -1,8 +1,14 @@
 {
  "tag": "nicaragua",
  "alt": "SurfYogaBeer Nicaragua",
- "updated": "2026-11-23",
+ "updated": "2026-12-04",
  "posts": [
+  {
+   "code": "DgfiSp9B9qI",
+   "user": "surfyogabeer",
+   "date": "2026-12-03",
+   "img": "p/DgfiSp9B9qI.jpg"
+  },
   {
    "code": "DgGFIs_BCb3",
    "user": "surfyogabeer",
@@ -140,12 +146,6 @@
    "user": "surfyogabeer",
    "date": "2026-03-23",
    "img": "p/DWO9sEvlVG1.jpg"
-  },
-  {
-   "code": "DVWniAkCnY5",
-   "user": "surfyogabeer",
-   "date": "2026-03-01",
-   "img": "p/DVWniAkCnY5.jpg"
   }
  ]
 }
