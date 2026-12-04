@@ -195,8 +195,9 @@ def read_hq(path=None):
 def merge_hq(feed, hq, today):
     """SYB HQ decides who leads what, and when. For a trip that has not started, its leaders are the people on its
     HQ tab and its dates are HQ's (MASTER); a trip HQ has that TRIPS does not list yet (no bookings so far) is added
-    from HQ, with the Easol product's name. Trips under way or over keep what TRIPS says (HQ_STAFF only holds
-    upcoming trips). Returns (rows, trips added, trips whose leaders or dates changed)."""
+    from HQ, with the Easol product's name; an upcoming trip with nobody left on its HQ tab loses its leaders here
+    too. Trips under way or over keep what TRIPS says (HQ_STAFF only holds upcoming trips). Returns (rows, trips
+    added, trips whose leaders or dates changed)."""
     if not hq:
         return feed, 0, 0
     by_tab = {}
@@ -218,6 +219,13 @@ def merge_hq(feed, hq, today):
             if new:
                 r = dict(r, **new)
                 changed += 1
+        elif (tab and s and s > today and r.get("leaders")
+              and r.get("status", "").upper() not in ("CANCELLED", "IDEA")):
+            # HQ_STAFF lists every upcoming trip that has anyone on its HQ tab (cancelled and idea trips aside), so
+            # an upcoming trip missing from it has nobody on it in HQ any more. TRIPS still names the old leaders
+            # until its next sync from HQ; HQ wins (Dec 4 2026: Sav taken off Turkey '27 kept showing on her page).
+            r = dict(r, leaders="", lead="")
+            changed += 1
         out.append(r)
     added = 0
     for tab, t in by_tab.items():
