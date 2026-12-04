@@ -14,6 +14,16 @@ import json, os, sys, datetime
 
 CAP = 40  # max reviews per trip file
 
+# Reviews written by people who are now on the SYB team stay on the site, but never lead a list.
+# Mantas, Dec 4 2026: "Move Eli's review down a little bit."
+# Each one is placed at position TEAM_SLOT (1 = first card) or lower in every file.
+# The widget code pinned in the pages (f1c60df9) re-sorts by photos, then date, and keeps this
+# file order only between reviews of the same day, so today Eli shows second (after Dylan Murphy,
+# same day). A widget build that keeps the file order would show him at TEAM_SLOT.
+# Names as they appear on Google, lowercase.
+TEAM_REVIEWERS = {"elijah elmore"}
+TEAM_SLOT = 5
+
 TRIPS = {
     "morocco":     ["morocco", "sybmorocco", "sahara", "marrakech"],
     "croatia":     ["croatia", "sybcroatia", "hvar", "split", "dubrovnik", "lopud"],
@@ -41,6 +51,16 @@ def keep(r):
     return r.get("rating") == 5 and len((r.get("text") or "").strip()) >= 40
 
 
+def team_down(items):
+    """Move team reviews that would sit above TEAM_SLOT down to TEAM_SLOT; everyone else keeps their order."""
+    late = [r for r in items[:TEAM_SLOT - 1] if (r.get("name") or "").strip().lower() in TEAM_REVIEWERS]
+    if not late:
+        return items
+    rest = [r for r in items if not any(r is t for t in late)]
+    i = min(TEAM_SLOT - 1, len(rest))
+    return rest[:i] + late + rest[i:]
+
+
 def slim(r):
     return {
         "name": r["name"],
@@ -66,7 +86,7 @@ def build(reviews, updated=None):
     # homepage / generic: newest with photos first
     withp = [r for r in good if r.get("images")]
     nop = [r for r in good if not r.get("images")]
-    out["all.json"] = pack((withp + nop)[:CAP])
+    out["all.json"] = pack(team_down(withp + nop)[:CAP])
 
     for trip, kws in TRIPS.items():
         hits = [r for r in good if any(k in r["text"].lower() for k in kws)]
@@ -74,7 +94,7 @@ def build(reviews, updated=None):
         if trip == "riviera":
             hits = [r for r in hits if any(k in r["text"].lower() for k in kws if k != "nice")
                     or " in nice" in r["text"].lower()]
-        out[trip + ".json"] = pack(hits[:CAP])
+        out[trip + ".json"] = pack(team_down(hits)[:CAP])
     return out
 
 
