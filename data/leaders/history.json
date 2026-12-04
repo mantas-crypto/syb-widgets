@@ -1899,9 +1899,7 @@
    "end": "2027-01-16",
    "dest": "Nicaragua",
    "leaders": [
-    "Mantas Z.",
-    "Steph C.",
-    "Nikki R."
+    "Mantas Z."
    ],
    "kind": "trip",
    "status": "LIVE",
@@ -1913,9 +1911,7 @@
    "end": "2027-01-22",
    "dest": "France (ski)",
    "leaders": [
-    "Eli E.",
-    "Charlie",
-    "Jess"
+    "Eli E."
    ],
    "kind": "trip",
    "status": "LIVE",
@@ -1927,8 +1923,7 @@
    "end": "2027-02-07",
    "dest": "Japan",
    "leaders": [
-    "Lauren S.",
-    "Maxime"
+    "Lauren S."
    ],
    "kind": "trip",
    "status": "LIVE",
@@ -1952,7 +1947,6 @@
    "end": "2027-02-15",
    "dest": "Guatemala",
    "leaders": [
-    "Bradford",
     "Eli E."
    ],
    "kind": "trip",
@@ -2151,9 +2145,7 @@
    "end": "2027-05-22",
    "dest": "Egypt",
    "leaders": [
-    "Nikki R.",
-    "Eli E.",
-    "Sarah C."
+    "Nikki R."
    ],
    "kind": "trip",
    "status": "LIVE",
@@ -2206,8 +2198,7 @@
    "end": "2027-06-24",
    "dest": "Kenya",
    "leaders": [
-    "Bri F.",
-    "Sam K."
+    "Bri F."
    ],
    "kind": "trip",
    "status": "LIVE",
@@ -2245,8 +2236,7 @@
    "end": "2027-07-01",
    "dest": "Kenya",
    "leaders": [
-    "Bri F.",
-    "Holly L."
+    "Bri F."
    ],
    "kind": "trip",
    "status": "LIVE",
@@ -2331,10 +2321,7 @@
    "start": "2027-08-23",
    "end": "2027-08-29",
    "dest": "Dolomites",
-   "leaders": [
-    "Sarah C.",
-    "Sam K."
-   ],
+   "leaders": [],
    "kind": "trip",
    "status": "LIVE",
    "ran": true
@@ -2358,9 +2345,7 @@
    "start": "2027-09-04",
    "end": "2027-09-10",
    "dest": "Croatia",
-   "leaders": [
-    "Nikki R."
-   ],
+   "leaders": [],
    "kind": "trip",
    "status": "LIVE",
    "ran": true
