@@ -11,7 +11,8 @@
  *   data-src="https://..."     or point at any JSON file instead
  *   data-keywords="bali,ubud"  extra filter on top of the file (any word matches)
  *   data-limit="24"            max cards (default 24)
- *   data-sort="photos"         photos | newest | random   (default photos: reviews with photos first, then newest)
+ *   data-sort="photos"         photos | newest | random   (default photos: reviews with photos first, then newest;
+ *                              with no data-sort, a file whose meta.order is "file" is shown in its own order)
  *   data-header="true"         show the stars + count pill above the cards
  *   data-theme="dark"          dark | light
  *   data-google-url="https://g.page/r/..."   where the pill (and the optional footer link) go
@@ -105,7 +106,10 @@
     return ds.ref ? BASE.replace(/@[^/]+\//, "@" + ds.ref + "/") : BASE;
   }
 
-  function pick(list, opt) {
+  // keepOrder: the data file is already in the order to show (meta.order "file", written by
+  // scripts/build-reviews.py: photos first, newest, team members' own reviews lower). Used unless
+  // the page sets data-sort itself.
+  function pick(list, opt, keepOrder) {
     var kws = (opt.keywords || "").toLowerCase().split(",").map(function (s) { return s.trim(); }).filter(Boolean);
     var out = list.filter(function (r) {
       if ((r.rating || 0) < opt.minRating) return false;
@@ -114,7 +118,9 @@
       var t = r.text.toLowerCase();
       return kws.some(function (k) { return t.indexOf(k) !== -1; });
     });
-    if (opt.sort === "random") {
+    if (keepOrder && !opt.sortSet) {
+      // leave the file order as it is
+    } else if (opt.sort === "random") {
       for (var i = out.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var x = out[i]; out[i] = out[j]; out[j] = x; }
     } else {
       out.sort(function (a, b) {
@@ -165,6 +171,7 @@
       keywords: ds.keywords || "",
       limit: Number(ds.limit || 24),
       sort: ds.sort || "photos",
+      sortSet: !!ds.sort,
       minRating: Number(ds.minRating || 5),
       header: ds.header !== "false",
       footer: ds.footer === "true" || ds.header === "false",
@@ -186,7 +193,7 @@
         return c;
       });
       var meta = Array.isArray(payload) ? {} : payload.meta || {};
-      var items = pick(list, opt);
+      var items = pick(list, opt, meta.order === "file");
       if (!items.length) { host.style.display = "none"; return; }
 
       var count = meta.total || list.length;

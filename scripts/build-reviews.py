@@ -15,13 +15,21 @@ import json, os, sys, datetime
 CAP = 40  # max reviews per trip file
 
 # Reviews written by people who are now on the SYB team stay on the site, but never lead a list.
-# Mantas, Dec 4 2026: "Move Eli's review down a little bit."
+# Mantas, Dec 4 2026: "Move Eli's review down a little bit." Then: "Sara Balaban is on the team,
+# so move her down as well." Same rule for everyone on the team (surfyogabeer.com/squad).
 # Each one is placed at position TEAM_SLOT (1 = first card) or lower in every file.
-# The widget code pinned in the pages (f1c60df9) re-sorts by photos, then date, and keeps this
-# file order only between reviews of the same day, so today Eli shows second (after Dylan Murphy,
-# same day). A widget build that keeps the file order would show him at TEAM_SLOT.
+# Every file is written in the order the widget shows (photos first, then newest, team reviews
+# lower) and says so with meta.order = "file". Widget builds from Dec 4 2026 keep that order;
+# the older build (f1c60df9) re-sorts by photos and date and only keeps it between same-day reviews.
 # Names as they appear on Google, lowercase.
-TEAM_REVIEWERS = {"elijah elmore"}
+TEAM_REVIEWERS = {
+    "elijah elmore", "sara balaban", "sarah catenac", "kaia hollerback", "steph currie",
+    "mantas zvinas", "bradford rahmlow", "santiago aranguren", "danielle kaplan", "mike shriner",
+    "carri bresnahan", "christian labertew", "savanna cyr", "lizzie allcock", "lauren smith",
+    "meag donnelly", "jill mercer", "adam frater", "adam turner", "cezary wojcik", "erin macleod",
+    "darryl corley", "nikki rosado", "courtney cochran", "jenny eisenberg", "brianna funk",
+    "jess bieda", "sam knollmeyer", "brycen metzger", "sarah mangelson",
+}
 TEAM_SLOT = 5
 
 TRIPS = {
@@ -76,17 +84,21 @@ def build(reviews, updated=None):
     """Return {file name: JSON text} for dist/reviews/. Pure function, used by scripts/refresh.py too."""
     total = len(reviews)
     rating = round(sum(r["rating"] for r in reviews) / total, 1)
-    meta = {"total": total, "rating": f"{rating:.1f}", "updated": updated or datetime.date.today().isoformat()}
+    meta = {"total": total, "rating": f"{rating:.1f}", "updated": updated or datetime.date.today().isoformat(),
+            "order": "file"}
     good = sorted([r for r in reviews if keep(r)], key=lambda r: r["date"], reverse=True)
     out = {}
 
     def pack(items):
         return json.dumps({"meta": meta, "reviews": [slim(r) for r in items]}, ensure_ascii=False, separators=(",", ":"))
 
+    def shown(items):
+        """The order the widget shows: reviews with photos first, newest first in each group, team reviews lower."""
+        photo = [r for r in items if any(i for i in (r.get("images") or []))]
+        return team_down(photo + [r for r in items if not any(i for i in (r.get("images") or []))])
+
     # homepage / generic: newest with photos first
-    withp = [r for r in good if r.get("images")]
-    nop = [r for r in good if not r.get("images")]
-    out["all.json"] = pack(team_down(withp + nop)[:CAP])
+    out["all.json"] = pack(shown(good)[:CAP])
 
     for trip, kws in TRIPS.items():
         hits = [r for r in good if any(k in r["text"].lower() for k in kws)]
@@ -94,7 +106,8 @@ def build(reviews, updated=None):
         if trip == "riviera":
             hits = [r for r in hits if any(k in r["text"].lower() for k in kws if k != "nice")
                     or " in nice" in r["text"].lower()]
-        out[trip + ".json"] = pack(team_down(hits)[:CAP])
+        # same 40 newest as before, shown photos first
+        out[trip + ".json"] = pack(shown(hits[:CAP]))
     return out
 
 
