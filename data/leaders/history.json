@@ -2460,7 +2460,7 @@
    "end": "2027-12-06",
    "trip": "Kiwibunga",
    "dest": "New Zealand",
-   "ran": false,
+   "ran": true,
    "leaders": [
     "Lauren S.",
     "Juliana T."
