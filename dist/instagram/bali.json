@@ -1,8 +1,14 @@
 {
  "tag": "bali",
  "alt": "SurfYogaBeer Bali",
- "updated": "2026-11-17",
+ "updated": "2026-12-07",
  "posts": [
+  {
+   "code": "DgqMaOhpsPx",
+   "user": "surfyogabeer",
+   "date": "2026-12-07",
+   "img": "p/DgqMaOhpsPx.jpg"
+  },
   {
    "code": "Df0j64nmhrE",
    "user": "surfyogabeer",
@@ -140,12 +146,6 @@
    "user": "surfyogabeer",
    "date": "2025-01-20",
    "img": "p/DFDWA1oPS1E.jpg"
-  },
-  {
-   "code": "DEiRsKPyUL0",
-   "user": "surfyogabeer",
-   "date": "2025-01-07",
-   "img": "p/DEiRsKPyUL0.jpg"
   }
  ]
 }
