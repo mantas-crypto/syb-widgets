@@ -1845,7 +1845,7 @@
     "Sam K."
    ],
    "kind": "trip",
-   "status": "RUNNING",
+   "status": "DONE",
    "ran": true
   },
   "Nicaragua NYE '26": {
@@ -1994,6 +1994,18 @@
    "kind": "trip",
    "status": "LIVE",
    "ran": true
+  },
+  "Nicaragua Surf Yoga Beer Feb 18 '27": {
+   "start": "2027-02-18",
+   "end": "2027-02-23",
+   "trip": "Surf Yoga Beer",
+   "dest": "Nicaragua",
+   "ran": false,
+   "leaders": [
+    "Nikki R."
+   ],
+   "kind": "trip",
+   "status": "LIVE"
   },
   "Finland #1 '27": {
    "start": "2027-03-13",
@@ -2235,7 +2247,7 @@
    ],
    "kind": "trip",
    "status": "LIVE",
-   "ran": false
+   "ran": true
   },
   "Kenya #2 '27": {
    "trip": "Safari Stylin'",
