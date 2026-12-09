@@ -56,7 +56,7 @@
      "alt": "SYB trip photo, Nicaragua"
     }
    ],
-   "short": "Adam F."
+   "short": "Adam"
   },
   {
    "key": "alex",
@@ -1792,63 +1792,6 @@
    "short": "Maxime"
   },
   {
-   "key": "adam-turner",
-   "name": "Adam Turner",
-   "first": "Adam",
-   "h1": [
-    "Adam",
-    "Turner."
-   ],
-   "page": "/trip-leaders/adam-turner",
-   "label": "Trip leader",
-   "tags": [
-    "lead"
-   ],
-   "city": "",
-   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjE5NWNiNDY3LWU3YmItNDkyOC04N2U2LTJhODgyY2MwOWY0NiIsInB1ciI6ImJsb2JfaWQifX0=--f7382fbda9f8068768a89d26a2f88040e53d7942/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/Adam1.webp",
-   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjE5NWNiNDY3LWU3YmItNDkyOC04N2U2LTJhODgyY2MwOWY0NiIsInB1ciI6ImJsb2JfaWQifX0=--f7382fbda9f8068768a89d26a2f88040e53d7942/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/Adam1.webp",
-   "pos": "50% 30%",
-   "story": [
-    {
-     "c": "Hi, I’m Adam.",
-     "pos": "50% 30%",
-     "i": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjE5NWNiNDY3LWU3YmItNDkyOC04N2U2LTJhODgyY2MwOWY0NiIsInB1ciI6ImJsb2JfaWQifX0=--f7382fbda9f8068768a89d26a2f88040e53d7942/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTE0MCxudWxsXSwic2F2ZXIiOnsic3RyaXAiOnRydWUsInF1YWxpdHkiOjg1fX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--f94b0c5e7d9ccc4d00da4fb53ee6cd31cb74f94c/Adam1.webp",
-     "alt": "Adam Turner, SYB trip leader"
-    },
-    {
-     "c": "Chamonix, French Alps",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjIzNDc5YWE1LTVlNTUtNGY4Ny1iODE5LTQwNjA2MTM1MGU3MSIsInB1ciI6ImJsb2JfaWQifX0=--d110fcd4039f0cb12a7da2196901cb1ae1a209f0/cx-06.jpg",
-     "alt": "SYB trip photo, Chamonix, French Alps"
-    },
-    {
-     "c": "Amalfi Coast, Italy",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjhiMjg0NGUyLWRjY2ItNDVkMy05ZjZjLTc3MTM5Y2IzZDBlNiIsInB1ciI6ImJsb2JfaWQifX0=--c4f4f8e989dd72669715305f0ae2483c012e01a7/am-06.jpg",
-     "alt": "SYB trip photo, Amalfi Coast, Italy"
-    },
-    {
-     "c": "Bali, Indonesia",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjM3MmIyMGU0LTM0ZGItNDUxNS05OTg0LWYzNDU1ZGY3NzU3MCIsInB1ciI6ImJsb2JfaWQifX0=--2e11d6dae059d5c975a31dc30b49d55be46ca4ed/bali-08.jpg",
-     "alt": "SYB trip photo, Bali, Indonesia"
-    },
-    {
-     "c": "Chamonix, French Alps",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjgxZTNlMDRmLWM5NjctNGQzNS05ZjNiLTVmYjRlZWNjNjc5MyIsInB1ciI6ImJsb2JfaWQifX0=--77dab21e15bb689f58fc9486259ef4b7ca0aa79e/cx-07.jpg",
-     "alt": "SYB trip photo, Chamonix, French Alps"
-    },
-    {
-     "c": "Amalfi Coast, Italy",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjI0MGFiMDFhLWFlMTUtNDFiMy05Mzc1LTJmNTI2NTE0ZWZjZCIsInB1ciI6ImJsb2JfaWQifX0=--9e6292d08c1ea0b301547602422b4fd5c09e8089/am-05.jpg",
-     "alt": "SYB trip photo, Amalfi Coast, Italy"
-    }
-   ],
-   "short": "Adam T."
-  },
-  {
    "key": "steph",
    "name": "Steph Currie",
    "first": "Steph",
@@ -2094,6 +2037,59 @@
     }
    ],
    "short": "Jess"
+  },
+  {
+   "key": "charlie",
+   "name": "Charlie Stillman",
+   "first": "Charlie",
+   "h1": [
+    "Charlie",
+    "Stillman."
+   ],
+   "page": "/trip-leaders/charlie",
+   "label": "Trip leader",
+   "tags": [
+    "lead"
+   ],
+   "city": "New Jersey",
+   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjA5MmZiY2ZjLWJkODAtNDE2My1iODkwLTkzZDljOGZkNzMxYiIsInB1ciI6ImJsb2JfaWQifX0=--d2a1a000e24553835e053e6d27ed1254b3e15dc4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/syb-leader-charlie-portrait.jpg",
+   "avpos": "48% 28%",
+   "avzoom": 1.8,
+   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjA5MmZiY2ZjLWJkODAtNDE2My1iODkwLTkzZDljOGZkNzMxYiIsInB1ciI6ImJsb2JfaWQifX0=--d2a1a000e24553835e053e6d27ed1254b3e15dc4/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/syb-leader-charlie-portrait.jpg",
+   "pos": "50% 30%",
+   "story": [
+    {
+     "c": "Hi, I’m Charlie.",
+     "pos": "50% 25%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjA5MmZiY2ZjLWJkODAtNDE2My1iODkwLTkzZDljOGZkNzMxYiIsInB1ciI6ImJsb2JfaWQifX0=--d2a1a000e24553835e053e6d27ed1254b3e15dc4/syb-leader-charlie-portrait.jpg",
+     "alt": "Charlie Stillman smiling with his chin on his hands, in a mint sweater"
+    },
+    {
+     "c": "Chamonix",
+     "pos": "50% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjY2NWI2NDY5LWQ0NjYtNDA4ZS04ZTc1LTA2MzgwMWE1MWNhMyIsInB1ciI6ImJsb2JfaWQifX0=--c30df51c7c11386f4687ae64cb2cf189d50ab889/syb-leader-charlie-chamonix.jpg",
+     "alt": "Charlie in front of snowy jagged peaks in the French Alps"
+    },
+    {
+     "c": "Behind the lens",
+     "pos": "55% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjY3YjVhZDhlLTZhNzAtNDFkOC1iYmEwLTYwNmZkNzI1Y2VlNiIsInB1ciI6ImJsb2JfaWQifX0=--bc4b4bb504af7723317abe2708cbb52bfe07004a/syb-leader-charlie-camera.jpg",
+     "alt": "Charlie holding a camera with a big lens in the marsh at sunset"
+    },
+    {
+     "c": "Fresh tracks",
+     "pos": "50% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjExZTI1ZDAwLTU4YTgtNDVjMi1iOWQxLWNmNzRkNGVhZWRiZSIsInB1ciI6ImJsb2JfaWQifX0=--26be339d92e6579bc4b3bdd0bbfdf0c0da4838b7/syb-leader-charlie-ski.jpg",
+     "alt": "Charlie on the slopes in a purple jacket, helmet and goggles"
+    },
+    {
+     "c": "After dark",
+     "pos": "50% 55%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjAyOWYwZjE2LThlNTgtNDNmNy04ZGU4LWY1NWZkYjA2OWUwYSIsInB1ciI6ImJsb2JfaWQifX0=--c72b7edaf951ec689e6c189bd9b32865df9e4c6a/syb-leader-charlie-night.jpg",
+     "alt": "Charlie in a beanie and track jacket outside a lit-up hotel at night"
+    }
+   ],
+   "short": "Charlie"
   }
  ],
  "team": [

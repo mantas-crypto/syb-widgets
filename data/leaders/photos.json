@@ -234,14 +234,6 @@
    "h": 892,
    "url": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjQyNWQ1NjNjLWEzYmQtNGJkMi1hMzgxLTFkMzVmNzNjYzkwYyIsInB1ciI6ImJsb2JfaWQifX0=--3edef6753a21888103cbec0d7abbbc1362c0d258/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTE0MCxudWxsXSwic2F2ZXIiOnsic3RyaXAiOnRydWUsInF1YWxpdHkiOjg1fX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--f94b0c5e7d9ccc4d00da4fb53ee6cd31cb74f94c/Maxime.webp"
   },
-  "adam-turner": {
-   "uuid": "195cb467-e7bb-4928-87e6-2a882cc09f46",
-   "hex": "f7382fbda9f8068768a89d26a2f88040e53d7942",
-   "name": "Adam1.webp",
-   "w": 720,
-   "h": 900,
-   "url": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjE5NWNiNDY3LWU3YmItNDkyOC04N2U2LTJhODgyY2MwOWY0NiIsInB1ciI6ImJsb2JfaWQifX0=--f7382fbda9f8068768a89d26a2f88040e53d7942/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbMTE0MCxudWxsXSwic2F2ZXIiOnsic3RyaXAiOnRydWUsInF1YWxpdHkiOjg1fX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--f94b0c5e7d9ccc4d00da4fb53ee6cd31cb74f94c/Adam1.webp"
-  },
   "steph": {
    "uuid": "dcc273ba-2e36-4d6f-8f9c-27a0339192e7",
    "hex": "384484dccb4722e80d6740ba6d6a2c2d7a18ed95",
@@ -272,6 +264,13 @@
    "name": "syb-leader-jess-portrait.jpg",
    "w": 1080,
    "h": 1920
+  },
+  "charlie": {
+   "uuid": "092fbcfc-bd80-4163-b890-93d9c8fd731b",
+   "hex": "d2a1a000e24553835e053e6d27ed1254b3e15dc4",
+   "name": "syb-leader-charlie-portrait.jpg",
+   "w": 1080,
+   "h": 1350
   }
  },
  "about": {
@@ -365,6 +364,20 @@
    "name": "syb-leader-jess-portrait.jpg",
    "w": 1080,
    "h": 1920
+  },
+  "charlie": {
+   "uuid": "ef295b43-5818-44d1-99ec-d803691ab15e",
+   "hex": "fce4478ee6c8984623c669807cb5d1fe208f7e5a",
+   "name": "syb-leader-charlie-sprint.jpg",
+   "w": 1365,
+   "h": 2048
+  },
+  "charlie-ring": {
+   "uuid": "092fbcfc-bd80-4163-b890-93d9c8fd731b",
+   "hex": "d2a1a000e24553835e053e6d27ed1254b3e15dc4",
+   "name": "syb-leader-charlie-portrait.jpg",
+   "w": 1080,
+   "h": 1350
   }
  },
  "erin": {
@@ -2753,6 +2766,49 @@
     }
    ],
    "total": 6
+  },
+  "charlie": {
+   "slides": [
+    {
+     "squad": true,
+     "cap": "Hi, I’m Charlie.",
+     "alt": "Charlie Stillman smiling with his chin on his hands, in a mint sweater",
+     "pos": "50% 25%"
+    },
+    {
+     "uuid": "665b6469-d466-408e-8e75-063801a51ca3",
+     "hex": "c30df51c7c11386f4687ae64cb2cf189d50ab889",
+     "name": "syb-leader-charlie-chamonix.jpg",
+     "cap": "Chamonix",
+     "alt": "Charlie in front of snowy jagged peaks in the French Alps",
+     "pos": "50% 40%"
+    },
+    {
+     "uuid": "67b5ad8e-6a70-41d8-bba0-606fd725cee6",
+     "hex": "bc4b4bb504af7723317abe2708cbb52bfe07004a",
+     "name": "syb-leader-charlie-camera.jpg",
+     "cap": "Behind the lens",
+     "alt": "Charlie holding a camera with a big lens in the marsh at sunset",
+     "pos": "55% 40%"
+    },
+    {
+     "uuid": "11e25d00-58a8-45c2-b9d1-cf74d4eaedbe",
+     "hex": "26be339d92e6579bc4b3bdd0bbfdf0c0da4838b7",
+     "name": "syb-leader-charlie-ski.jpg",
+     "cap": "Fresh tracks",
+     "alt": "Charlie on the slopes in a purple jacket, helmet and goggles",
+     "pos": "50% 45%"
+    },
+    {
+     "uuid": "029f0f16-8e58-43f7-8de8-f55fdb069e0a",
+     "hex": "c72b7edaf951ec689e6c189bd9b32865df9e4c6a",
+     "name": "syb-leader-charlie-night.jpg",
+     "cap": "After dark",
+     "alt": "Charlie in a beanie and track jacket outside a lit-up hotel at night",
+     "pos": "50% 55%"
+    }
+   ],
+   "total": 5
   }
  },
  "ring": {
@@ -2766,6 +2822,11 @@
    "about": "jess-ring",
    "pos": "48% 20%",
    "zoom": 2
+  },
+  "charlie": {
+   "about": "charlie-ring",
+   "pos": "48% 28%",
+   "zoom": 1.8
   }
  }
 }

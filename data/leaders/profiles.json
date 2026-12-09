@@ -1230,43 +1230,6 @@
     "Life on the road"
    ]
   },
-  "adam-turner": {
-   "name": "Adam Turner",
-   "first": "Adam",
-   "h1": [
-    "Adam",
-    "Turner."
-   ],
-   "city": "",
-   "ig": "adam.k.turner",
-   "chat": "dm",
-   "title": "New on the Squad",
-   "bio": "The newest leader on the SYB squad. Adam has led SYB crews in Bali and on the Amalfi Coast, and when the snow falls he heads for the Alps. If there’s fresh powder, he’s the first one on the lift.",
-   "bio_src": "placeholder",
-   "qa": [
-    [
-     "How did you find SYB?",
-     "One trip as a traveler. By the last night I was asking how to lead one.",
-     "placeholder"
-    ],
-    [
-     "Favorite SYB moment?",
-     "Amalfi, June 2026. Thirty-five of us on the coast, and every dinner ran late.",
-     "placeholder"
-    ],
-    [
-     "Your go-to travel hack?",
-     "Pack your ski layers in your carry-on. A lost bag should never cost you a day on the mountain.",
-     "placeholder"
-    ]
-   ],
-   "chips": [
-    "Ski trips",
-    "Snowboarding",
-    "Amalfi Coast",
-    "Bali"
-   ]
-  },
   "steph": {
    "name": "Steph Currie",
    "first": "Steph",
@@ -1408,6 +1371,42 @@
     "Performance coaching",
     "Ski trips",
     "Mountain hikes"
+   ]
+  },
+  "charlie": {
+   "name": "Charlie Stillman",
+   "first": "Charlie",
+   "h1": [
+    "Charlie",
+    "Stillman."
+   ],
+   "city": "New Jersey",
+   "ig": "chuckiestills",
+   "chat": "dm",
+   "title": "Producer and Photographer",
+   "bio": "A professional silly goose and photographer who stays active with sports, hiking and galavanting around town. By day he’s an advertising producer with Super Bowl commercials to his name, and he runs his own studio in New Jersey.",
+   "qa": [
+    [
+     "How did you find SYB?",
+     "I met Bradford while photographing one of his workout classes. Next thing I know he talked me into joining him on the next Chamonix trip.",
+     "real"
+    ],
+    [
+     "What do you do day to day?",
+     "I’m an advertising producer who has produced Super Bowl commercials and now operates a studio in NJ.",
+     "real"
+    ],
+    [
+     "Something people wouldn’t guess about you?",
+     "I can sprint faster than you.",
+     "real"
+    ]
+   ],
+   "chips": [
+    "Photography",
+    "Ski trips",
+    "Hiking",
+    "Sports"
    ]
   }
  },
