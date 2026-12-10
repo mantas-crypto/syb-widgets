@@ -137,7 +137,8 @@
   function stars(n) {
     var s = "";
     for (var i = 0; i < Math.round(n); i++) s += STAR;
-    return '<span class="stars" aria-label="' + n + ' out of 5 stars">' + s + "</span>";
+    // role="img": aria-label is not allowed on a plain span (PageSpeed: "Elements use prohibited ARIA attributes")
+    return '<span class="stars" role="img" aria-label="' + n + ' out of 5 stars">' + s + "</span>";
   }
 
   function card(r, i) {
