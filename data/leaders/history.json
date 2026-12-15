@@ -2001,7 +2001,7 @@
    "end": "2027-02-23",
    "trip": "Surf Yoga Beer",
    "dest": "Nicaragua",
-   "ran": false,
+   "ran": true,
    "leaders": [
     "Nikki R."
    ],
