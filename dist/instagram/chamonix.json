@@ -1,8 +1,14 @@
 {
  "tag": "chamonix",
  "alt": "SurfYogaBeer Chamonix",
- "updated": "2026-11-03",
+ "updated": "2026-12-15",
  "posts": [
+  {
+   "code": "Dg8POn5mlvI",
+   "user": "surfyogabeer",
+   "date": "2026-12-14",
+   "img": "p/Dg8POn5mlvI.jpg"
+  },
   {
    "code": "DfSNzkMBJ7n",
    "user": "surfyogabeer",
@@ -140,12 +146,6 @@
    "user": "surfyogabeer",
    "date": "2024-02-26",
    "img": "p/C30QVHhOl1-.jpg"
-  },
-  {
-   "code": "C3u_lknurCi",
-   "user": "surfyogabeer",
-   "date": "2024-02-24",
-   "img": "p/C3u_lknurCi.jpg"
   }
  ]
 }
