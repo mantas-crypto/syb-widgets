@@ -92,6 +92,7 @@ PLACES = {
     "Portugal": ("Portugal", "Portugal", "/portugal", "PT"),
     "Norway": ("Norway", "Norway", "/norway", "NO"),
     "New Zealand": ("South Island, New Zealand", "New Zealand", "/new-zealand", "NZ"),
+    "Thailand": ("Thailand", "Thailand", "/thailand", "TH"),
     "Ireland": ("Ireland", "Ireland", "", "IE"),
     "Mexico": ("Mexico", "Mexico", "", "MX"),
     "NYC": ("New York City", "New York", "", "US"),
@@ -108,7 +109,7 @@ PLACES = {
 }
 COUNTRY = {"NI": "Nicaragua", "ID": "Indonesia", "FI": "Finland", "FR": "France", "IT": "Italy", "KE": "Kenya", "HR": "Croatia",
            "IS": "Iceland", "TR": "Turkey", "MA": "Morocco", "EG": "Egypt", "JP": "Japan", "PH": "Philippines", "BZ": "Belize",
-           "GT": "Guatemala", "CH": "Switzerland", "GR": "Greece", "PT": "Portugal", "NO": "Norway", "NZ": "New Zealand", "IE": "Ireland", "MX": "Mexico",
+           "GT": "Guatemala", "CH": "Switzerland", "GR": "Greece", "PT": "Portugal", "NO": "Norway", "NZ": "New Zealand", "TH": "Thailand", "IE": "Ireland", "MX": "Mexico",
            "US": "United States", "ES": "Spain", "CU": "Cuba", "HN": "Honduras", "CR": "Costa Rica"}
 
 
