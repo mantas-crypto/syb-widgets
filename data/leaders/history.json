@@ -2443,7 +2443,7 @@
    "end": "2027-11-19",
    "trip": "Let It Glow",
    "dest": "Thailand",
-   "ran": false,
+   "ran": true,
    "leaders": [
     "Eli E."
    ],
