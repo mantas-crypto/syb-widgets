@@ -527,7 +527,7 @@ def reviews(key, prof, data, feature_img):
     else:
         out.append('<figure class="syl-feature no-img"><div></div></figure>')
         out.append('<div class="syl-quotes" data-reviews hidden></div>')
-    out.append('<p class="syl-proof">SYB has a 4.9 on Google from 300+ reviews. <a data-syl="reviews-all" href="/testimonials">Read more</a></p>')
+    out.append('<p class="syl-proof">SYB has a 5.0 on Google from 300+ reviews. <a data-syl="reviews-all" href="/testimonials">Read more</a></p>')
     out.append('</div></section>')
     return "\n".join(out)
 
