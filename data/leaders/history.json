@@ -1987,12 +1987,10 @@
   },
   "Philippines '27": {
    "trip": "Islands of Palawan",
-   "start": "2027-02-17",
-   "end": "2027-02-23",
+   "start": "2027-02-15",
+   "end": "2027-02-22",
    "dest": "Philippines",
-   "leaders": [
-    "Lizzie"
-   ],
+   "leaders": [],
    "kind": "trip",
    "status": "LIVE",
    "ran": true
