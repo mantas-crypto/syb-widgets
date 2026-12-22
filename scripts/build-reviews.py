@@ -82,8 +82,12 @@ def slim(r):
 
 def build(reviews, updated=None):
     """Return {file name: JSON text} for dist/reviews/. Pure function, used by scripts/refresh.py too."""
-    total = len(reviews)
-    rating = round(sum(r["rating"] for r in reviews) / total, 1)
+    # The number on the site has to match the one people see on Google, so only reviews read from Google itself
+    # count (they carry a Google id). Reviews saved in the Elfsight era that Google does not list stay in the data
+    # but do not count. Dec 21 2026: all 349 saved reviews gave 4.9 while Google showed 5.0; the 331 from Google give 5.0.
+    counted = [r for r in reviews if r.get("gid")] or reviews
+    total = len(counted)
+    rating = round(sum(r["rating"] for r in counted) / total, 1)
     meta = {"total": total, "rating": f"{rating:.1f}", "updated": updated or datetime.date.today().isoformat(),
             "order": "file"}
     good = sorted([r for r in reviews if keep(r)], key=lambda r: r["date"], reverse=True)
