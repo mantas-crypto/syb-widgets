@@ -1269,45 +1269,57 @@
     "lead"
    ],
    "city": "Las Vegas",
-   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Ijg2MGE1ZTMwLTQxYjgtNDNjZS1iNmI3LTY0ZTVmYjRkMDA2YyIsInB1ciI6ImJsb2JfaWQifX0=--e30ea4da57a563254ba2305bed95c97524aac891/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/Sav.webp",
-   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Ijg2MGE1ZTMwLTQxYjgtNDNjZS1iNmI3LTY0ZTVmYjRkMDA2YyIsInB1ciI6ImJsb2JfaWQifX0=--e30ea4da57a563254ba2305bed95c97524aac891/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/Sav.webp",
+   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjY2ZTIzMDIxLTI2YzgtNGRhNS1iNzg0LTliY2YzYmZiYWFlNiIsInB1ciI6ImJsb2JfaWQifX0=--42fe929bd63edcd76bc605c50d4875223ea2a6c7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/syb-leader-sav-portrait.jpg",
+   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjY2ZTIzMDIxLTI2YzgtNGRhNS1iNzg0LTliY2YzYmZiYWFlNiIsInB1ciI6ImJsb2JfaWQifX0=--42fe929bd63edcd76bc605c50d4875223ea2a6c7/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/syb-leader-sav-portrait.jpg",
    "pos": "50% 30%",
    "story": [
     {
      "c": "Hi, I’m Sav.",
-     "pos": "50% 30%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Ijg2MGE1ZTMwLTQxYjgtNDNjZS1iNmI3LTY0ZTVmYjRkMDA2YyIsInB1ciI6ImJsb2JfaWQifX0=--e30ea4da57a563254ba2305bed95c97524aac891/Sav.webp",
-     "alt": "Sav Cyr, SYB trip leader"
+     "pos": "50% 25%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjY2ZTIzMDIxLTI2YzgtNGRhNS1iNzg0LTliY2YzYmZiYWFlNiIsInB1ciI6ImJsb2JfaWQifX0=--42fe929bd63edcd76bc605c50d4875223ea2a6c7/syb-leader-sav-portrait.jpg",
+     "alt": "Sav Cyr smiling over her shoulder at the beach at golden hour, in a green swimsuit"
     },
     {
-     "c": "Egypt",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjFkOTFiM2EwLTU2ZmQtNGE3Zi1iZjQ0LWIyNTFmMWQ0MDJjMiIsInB1ciI6ImJsb2JfaWQifX0=--697e8d1e37fa1b97079fa322deb5efebfa2fbdd0/egypt-10.jpg",
-     "alt": "SYB trip photo, Egypt"
+     "c": "Canyon views, Iceland",
+     "pos": "42% 72%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImVkZGNhNzkwLWFiMjEtNDBmYi1hYWUwLTIyYWU4MjFkMjY3ZSIsInB1ciI6ImJsb2JfaWQifX0=--9e925af3cd70d442fae014bcf62b01e3b4ae5831/syb-leader-sav-iceland-canyon.jpg",
+     "alt": "Sav with one arm up on a rock above a mossy green canyon in Iceland"
     },
     {
-     "c": "Croatia",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjJlM2IxNzU0LTQ2N2MtNGIwZS04NDU1LTQ4NDU1MjUyM2U3MyIsInB1ciI6ImJsb2JfaWQifX0=--639840a44c9b09056dd9964af68225cf748ffb7c/croatia-09.jpg",
-     "alt": "SYB trip photo, Croatia"
+     "c": "Catching waves, Nicaragua",
+     "pos": "45% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjlmM2Y5MzFjLWEzOGEtNDU0YS1hMzg2LWYzNmZmNjk2MmExZCIsInB1ciI6ImJsb2JfaWQifX0=--d8e348bbdb2312825d2d2810948f11ae4cef8f83/syb-leader-sav-nicaragua-surf.jpg",
+     "alt": "Sav grinning on a blue surfboard as she rides a wave"
     },
     {
-     "c": "Iceland",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjU3NjZkOGMwLThlODItNDlhMy1iZGE5LTc0MjRiZGQxYzQyNiIsInB1ciI6ImJsb2JfaWQifX0=--b25ffa3ec716545655d3312e12f5170ca46fd1a0/ic-08.jpg",
-     "alt": "SYB trip photo, Iceland"
+     "c": "On the mic, Las Vegas",
+     "pos": "35% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImQxMWQwYTA3LWJjNjQtNDg0ZC04OGU0LTExY2E3ODdmNTVhMCIsInB1ciI6ImJsb2JfaWQifX0=--7ce2b076c653f1df184e686f886783849cbc2080/syb-leader-sav-vegas-stage.jpg",
+     "alt": "Sav on stage with a microphone and one arm up, in front of a big SurfYogaBeer screen"
     },
     {
-     "c": "Belize",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImIzNmQxMmM0LWU4MmMtNDdlNC1hNmUyLWY3ZTUyYzJhZGZiNCIsInB1ciI6ImJsb2JfaWQifX0=--d64aa1e13db488be9fb7712fc29b07462661f9f1/belize-03.jpg",
-     "alt": "SYB trip photo, Belize"
+     "c": "Island hopping, Philippines",
+     "pos": "50% 50%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImZjY2IwMjdiLWE2YTctNGZmZS1iMDYyLTU5MDYwMzE3NWM0YyIsInB1ciI6ImJsb2JfaWQifX0=--708a56a2944f939ef89e1cdfb10fe77a87a2c246/syb-leader-sav-philippines-boat.jpg",
+     "alt": "Sav lying across the front of a boat in a blue swimsuit, with islands behind her"
     },
     {
-     "c": "Nicaragua",
-     "pos": "50% 40%",
-     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImIzZDMxNDJjLTc0NTgtNDFjMi04ZGE3LTM1NzM5NDliM2ZiNCIsInB1ciI6ImJsb2JfaWQifX0=--953ac375ff15b478dc7640870645edc949a690c8/nica-classic-02.jpg",
-     "alt": "SYB trip photo, Nicaragua"
+     "c": "Wig night, Nicaragua",
+     "pos": "50% 55%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjRjNTljZWE5LTZiNzMtNDE1NS1iZDMyLWNkYWI0YWEwZWQ3NSIsInB1ciI6ImJsb2JfaWQifX0=--050603e9b04281883863a02e4f378f9394c2c3eb/syb-leader-sav-nicaragua-wigs.jpg",
+     "alt": "Sav and her crew in wigs under a SurfYogaBeer banner"
+    },
+    {
+     "c": "Waterfall day, Iceland",
+     "pos": "55% 78%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImEwYjY0NDc5LTg2N2EtNGUxZS04MzRmLTAwNjEyOTI5ZTI2OCIsInB1ciI6ImJsb2JfaWQifX0=--5697fe67706b45bf20a7f5962e8ba845ce6de4d2/syb-leader-sav-iceland-waterfall.jpg",
+     "alt": "Sav laughing and squatting on a rock in front of a big waterfall in Iceland"
+    },
+    {
+     "c": "Sunset on the water",
+     "pos": "46% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjA5Y2VjY2MzLWFkYWMtNGE5My1iMDE2LTNiZGI5ZDE3YjVlZCIsInB1ciI6ImJsb2JfaWQifX0=--b845b4fafc3e2d4729cd03a7b1c2c5a7594a3768/syb-leader-sav-sunset-boat.jpg",
+     "alt": "Sav and two friends striking a pose on a boat at sunset"
     }
    ],
    "short": "Sav"

@@ -79,11 +79,11 @@
    "h": 900
   },
   "sav": {
-   "uuid": "860a5e30-41b8-43ce-b6b7-64e5fb4d006c",
-   "hex": "e30ea4da57a563254ba2305bed95c97524aac891",
-   "name": "Sav.webp",
-   "w": 555,
-   "h": 700
+   "uuid": "66e23021-26c8-4da5-b784-9bcf3bfbaae6",
+   "hex": "42fe929bd63edcd76bc605c50d4875223ea2a6c7",
+   "name": "syb-leader-sav-portrait.jpg",
+   "w": 1200,
+   "h": 1800
   },
   "holly": {
    "uuid": "6dd0da6b-e373-4dc6-9530-ef2afa067c38",
@@ -378,6 +378,13 @@
    "name": "syb-leader-charlie-portrait.jpg",
    "w": 1080,
    "h": 1350
+  },
+  "sav": {
+   "uuid": "8e2f6014-247e-41d2-a059-ecef83e4f63e",
+   "hex": "fcdb4c972efb6302232b803c1ddbda0b4c6f077a",
+   "name": "syb-leader-sav-vegas-mic.jpg",
+   "w": 1154,
+   "h": 1715
   }
  },
  "erin": {
@@ -2809,6 +2816,144 @@
     }
    ],
    "total": 5
+  },
+  "sav": {
+   "slides": [
+    {
+     "squad": true,
+     "alt": "Sav Cyr smiling over her shoulder at the beach at golden hour, in a green swimsuit",
+     "pos": "50% 25%"
+    },
+    {
+     "uuid": "eddca790-ab21-40fb-aae0-22ae821d267e",
+     "hex": "9e925af3cd70d442fae014bcf62b01e3b4ae5831",
+     "name": "syb-leader-sav-iceland-canyon.jpg",
+     "cap": "Canyon views, Iceland",
+     "alt": "Sav with one arm up on a rock above a mossy green canyon in Iceland",
+     "pos": "42% 72%"
+    },
+    {
+     "uuid": "9f3f931c-a38a-454a-a386-f36ff6962a1d",
+     "hex": "d8e348bbdb2312825d2d2810948f11ae4cef8f83",
+     "name": "syb-leader-sav-nicaragua-surf.jpg",
+     "cap": "Catching waves, Nicaragua",
+     "alt": "Sav grinning on a blue surfboard as she rides a wave",
+     "pos": "45% 45%"
+    },
+    {
+     "uuid": "d11d0a07-bc64-484d-88e4-11ca787f55a0",
+     "hex": "7ce2b076c653f1df184e686f886783849cbc2080",
+     "name": "syb-leader-sav-vegas-stage.jpg",
+     "cap": "On the mic, Las Vegas",
+     "alt": "Sav on stage with a microphone and one arm up, in front of a big SurfYogaBeer screen",
+     "pos": "35% 40%"
+    },
+    {
+     "uuid": "fccb027b-a6a7-4ffe-b062-590603175c4c",
+     "hex": "708a56a2944f939ef89e1cdfb10fe77a87a2c246",
+     "name": "syb-leader-sav-philippines-boat.jpg",
+     "cap": "Island hopping, Philippines",
+     "alt": "Sav lying across the front of a boat in a blue swimsuit, with islands behind her",
+     "pos": "50% 50%"
+    },
+    {
+     "uuid": "4c59cea9-6b73-4155-bd32-cdab4aa0ed75",
+     "hex": "050603e9b04281883863a02e4f378f9394c2c3eb",
+     "name": "syb-leader-sav-nicaragua-wigs.jpg",
+     "cap": "Wig night, Nicaragua",
+     "alt": "Sav and her crew in wigs under a SurfYogaBeer banner",
+     "pos": "50% 55%"
+    },
+    {
+     "uuid": "a0b64479-867a-4e1e-834f-00612929e268",
+     "hex": "5697fe67706b45bf20a7f5962e8ba845ce6de4d2",
+     "name": "syb-leader-sav-iceland-waterfall.jpg",
+     "cap": "Waterfall day, Iceland",
+     "alt": "Sav laughing and squatting on a rock in front of a big waterfall in Iceland",
+     "pos": "55% 78%"
+    },
+    {
+     "uuid": "09ceccc3-adac-4a93-b016-3bdb9d17b5ed",
+     "hex": "b845b4fafc3e2d4729cd03a7b1c2c5a7594a3768",
+     "name": "syb-leader-sav-sunset-boat.jpg",
+     "cap": "Sunset on the water",
+     "alt": "Sav and two friends striking a pose on a boat at sunset",
+     "pos": "46% 40%"
+    },
+    {
+     "uuid": "b6c1c884-c6ca-4105-bc10-02bbb2d703de",
+     "hex": "8f99a39ccfa637b45bfe455599803530197ba3f0",
+     "name": "syb-leader-sav-belize-shaka.jpg",
+     "cap": "Shakas in Belize",
+     "alt": "Sav and a friend throwing shakas by the pool in Belize, both in SYB tank tops",
+     "pos": "42% 40%"
+    },
+    {
+     "uuid": "92320197-9ea3-45b1-ac94-7febe1fb88bf",
+     "hex": "7af0ac784830f996efc6c7dc2626f93cb3bdbe1c",
+     "name": "syb-leader-sav-workout.jpg",
+     "cap": "Morning workout",
+     "alt": "Sav and the group holding a squat with wooden blocks in front of a thatched palapa",
+     "pos": "68% 60%"
+    },
+    {
+     "uuid": "d9fbc02a-4707-41b5-8936-e0932a8d8e8e",
+     "hex": "0bd5f0827ffe5c2fde8e5122984e6da4c95fd55d",
+     "name": "syb-leader-sav-laughing.jpg",
+     "cap": "Good company",
+     "alt": "Sav laughing with her eyes closed in the middle of the group",
+     "pos": "48% 50%"
+    },
+    {
+     "uuid": "3b0796a6-d79e-4b04-afce-4e7f15fb6f56",
+     "hex": "16847c2a04d2581aa7abed787969a793d39b282e",
+     "name": "syb-leader-sav-beach-crew.jpg",
+     "cap": "Beach crew, Nicaragua",
+     "alt": "Sav and four friends throwing shakas at the edge of the sea",
+     "pos": "50% 45%"
+    },
+    {
+     "uuid": "075a79fa-f0c0-4940-aa91-bfb84f0b89ae",
+     "hex": "ed61c33ecbc18be0eeed35a73145971658c156b7",
+     "name": "syb-leader-sav-crow-pose.jpg",
+     "cap": "Crow pose at sunset",
+     "alt": "Sav and two friends balancing in crow pose on a wet beach at sunset",
+     "pos": "50% 45%"
+    },
+    {
+     "uuid": "6bcd45e2-cf5a-4956-8969-ad844ab7d21f",
+     "hex": "405b0309527f8b4310332d9782402f5d3bcd32c4",
+     "name": "syb-leader-sav-belize-poolside.jpg",
+     "cap": "Leading the workout, Belize",
+     "alt": "Sav coaching with a headset by the pool in Belize, in an SYB sports bra",
+     "pos": "50% 90%"
+    },
+    {
+     "uuid": "cc5b7bc0-35d1-4bee-92b6-512b2ac98dd5",
+     "hex": "fb204bfd99ce91b5afb900ae58a1e20de14f0544",
+     "name": "syb-leader-sav-iceland-canyon-duo.jpg",
+     "cap": "Hiking day, Iceland",
+     "alt": "Sav and a friend posing on a rock above a canyon and river in Iceland",
+     "pos": "50% 80%"
+    },
+    {
+     "uuid": "9a20e121-8586-4b4f-ad56-7c399748a0dc",
+     "hex": "07207dfff103b55df12f8f9172c1bb36a3c4556a",
+     "name": "syb-leader-sav-iceland-hot-spring.jpg",
+     "cap": "Hot spring, Iceland",
+     "alt": "Sav up to her chin in milky blue water, hands over her nose",
+     "pos": "50% 60%"
+    }
+   ],
+   "feature": {
+    "uuid": "9bb9ff07-6faf-4c6b-a9df-3b8b1942a622",
+    "hex": "0a97c6319bf87bb2a8b067079cb851870b872633",
+    "name": "syb-leader-sav-glitter.jpg",
+    "w": 1179,
+    "h": 777,
+    "alt": "Sav putting glitter on a friend’s nose at dinner"
+   },
+   "hold_pool": true
   }
  },
  "ring": {
