@@ -516,6 +516,20 @@
       ],
       "page": "/trip-leaders/charlie",
       "added": "2026-12-09"
+    },
+    "sarah-kurpiers": {
+      "name": "Sarah Kurpiers",
+      "first": "Sarah",
+      "feed": [
+        "Sarah K."
+      ],
+      "aliases": [
+        "Sarah",
+        "Sarah K",
+        "Sarah Kurpiers"
+      ],
+      "page": "/trip-leaders/sarah-kurpiers",
+      "added": "2026-12-23"
     }
   }
 }

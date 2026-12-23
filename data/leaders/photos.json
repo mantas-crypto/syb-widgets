@@ -271,6 +271,13 @@
    "name": "syb-leader-charlie-portrait.jpg",
    "w": 1080,
    "h": 1350
+  },
+  "sarah-kurpiers": {
+   "uuid": "df26ed91-94e6-4cdb-8ba5-3fbd9f3ab6ac",
+   "hex": "c60a274b09a54a9d06a862a5e6e3ec3a989d4569",
+   "name": "syb-leader-sarah-kurpiers-portrait.jpg",
+   "w": 1040,
+   "h": 1300
   }
  },
  "about": {
@@ -385,6 +392,20 @@
    "name": "syb-leader-sav-vegas-mic.jpg",
    "w": 1154,
    "h": 1715
+  },
+  "sarah-kurpiers": {
+   "uuid": "10c3dfa5-1538-4e54-826d-379de06cae03",
+   "hex": "54e8635b34b31ccbd65c23156408ec9b0925a530",
+   "name": "syb-leader-sarah-kurpiers-dolomites-smile.jpg",
+   "w": 1092,
+   "h": 1365
+  },
+  "sarah-kurpiers-ring": {
+   "uuid": "df26ed91-94e6-4cdb-8ba5-3fbd9f3ab6ac",
+   "hex": "c60a274b09a54a9d06a862a5e6e3ec3a989d4569",
+   "name": "syb-leader-sarah-kurpiers-portrait.jpg",
+   "w": 1040,
+   "h": 1300
   }
  },
  "erin": {
@@ -2954,6 +2975,57 @@
     "alt": "Sav putting glitter on a friend’s nose at dinner"
    },
    "hold_pool": true
+  },
+  "sarah-kurpiers": {
+   "slides": [
+    {
+     "squad": true,
+     "cap": "Hi, I’m Sarah.",
+     "alt": "Sarah Kurpiers laughing on the beach at dusk in a white dress",
+     "pos": "50% 30%"
+    },
+    {
+     "uuid": "681a6dfc-a781-423b-8b57-6038b12c0e6f",
+     "hex": "90bee3d12e6b36bfc79aca33a56eb6c3f7cfcff1",
+     "name": "syb-leader-sarah-kurpiers-dolomites-rock.jpg",
+     "cap": "Tree pose, Dolomites",
+     "alt": "Sarah in tree pose on top of a boulder in the Dolomites",
+     "pos": "50% 45%"
+    },
+    {
+     "uuid": "74711519-103f-4e7d-9972-f7471521c7e2",
+     "hex": "663cf1ff060775ca59935890585332cbce482949",
+     "name": "syb-leader-sarah-kurpiers-surf.jpg",
+     "cap": "Catching waves, Nicaragua",
+     "alt": "Sarah riding a wave in Nicaragua with the big rock behind her",
+     "pos": "50% 50%"
+    },
+    {
+     "uuid": "b344357d-afbd-4799-8a1c-256e951decd1",
+     "hex": "a87ae0fd656b2f8d20c6823e53fca9c2f42b12c9",
+     "name": "syb-leader-sarah-kurpiers-yoga.jpg",
+     "cap": "Morning yoga, Nicaragua",
+     "alt": "Sarah in an SYB top, arms up, leading yoga on a deck above the ocean",
+     "pos": "50% 45%"
+    },
+    {
+     "uuid": "92d8d7e9-a2e0-4241-acf7-2ea303a9f732",
+     "hex": "e75dd77fa246e6f5fa04edbab9861e2e20fb678d",
+     "name": "syb-leader-sarah-kurpiers-karaoke.jpg",
+     "cap": "Karaoke night, Nicaragua",
+     "alt": "Sarah and the crew arm in arm, singing karaoke",
+     "pos": "50% 40%"
+    },
+    {
+     "uuid": "eee30f60-0ec4-4b2f-9f1e-fb95fd533527",
+     "hex": "2d0269ac92ea02c69a3a94f03f64be9891967835",
+     "name": "syb-leader-sarah-kurpiers-dance.jpg",
+     "cap": "Dance party, Nicaragua",
+     "alt": "Dancing on the table in a pink wig, arms in the air",
+     "pos": "50% 30%"
+    }
+   ],
+   "total": 6
   }
  },
  "ring": {
@@ -2972,6 +3044,11 @@
    "about": "charlie-ring",
    "pos": "48% 28%",
    "zoom": 1.8
+  },
+  "sarah-kurpiers": {
+   "about": "sarah-kurpiers-ring",
+   "pos": "44% 31%",
+   "zoom": 2.6
   }
  }
 }

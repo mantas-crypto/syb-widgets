@@ -1409,6 +1409,49 @@
     "Hiking",
     "Sports"
    ]
+  },
+  "sarah-kurpiers": {
+   "name": "Sarah Kurpiers",
+   "first": "Sarah",
+   "h1": [
+    "Sarah",
+    "Kurpiers."
+   ],
+   "city": "San Diego",
+   "ig": "skurpiers",
+   "chat": "san-diego",
+   "title": "SoCal Sunshine",
+   "bio": "Sarah loves all things outdoors, adventure, and adrenaline. Tech girl by week; yoga teacher, ocean lover, mountain girl, and aspiring surfer by weekend. After two cross-country moves, she’s developed a knack for building community and turning strangers into lifelong friends. Based in San Diego, she’ll bring a little SoCal sunshine wherever she goes, but this former Midwesterner is no stranger to roughing a cold day. Expect spontaneous dance parties, lots of laughs, and a little extra magic and whimsy in the everyday moments.",
+   "qa": [
+    [
+     "How did you find SYB?",
+     "I was a victim of Instagram ads and couldn’t get the word “Yolomites” out of my head for months. I finally made a last-minute decision to book this bucket-list location, ready for my first “solo” adventure abroad. Turns out, it was the least alone I’d ever felt. There’s something so special about being surrounded by like-minded people who want to experience as much of the world as possible and live life to the fullest. I drank the Gatorade, and just three months later, I was at SYB Leadership Academy in Nicaragua. Now I can’t wait for more mountains, miles, yoga classes, new faces, and silly memories in the most incredible places around the world.",
+     "real"
+    ],
+    [
+     "Best night on a trip?",
+     "A silly theme and even sillier games. Prepare to play Zoomie Zoomie and belt your heart out at karaoke. Honorable mention for the late-night deep convos under the stars.",
+     "real"
+    ],
+    [
+     "Favorite SYB moment?",
+     "Stumbling upon a lakeside pop-up DJ set at a car dealership during a night out in Italy. Dancing our hearts out in swim goggles and somehow getting pulled onto the stage with the entourage. One of those “how is this real life?” and also “where are we?” kind of nights.",
+     "real"
+    ],
+    [
+     "Something people wouldn’t guess about you?",
+     "I was a downhill ski racer in high school (on Southeast Michigan “hills” that were really old trash dumps). Very grateful to now be living out my West Coast ski girl dreams in the Sierras and Rockies.",
+     "real"
+    ]
+   ],
+   "chips": [
+    "Yoga",
+    "Adventure trips",
+    "Convincing you the view is worth it",
+    "Dance parties",
+    "Social media",
+    "Strangers to friends"
+   ]
   }
  },
  "city_chats": {

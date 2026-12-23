@@ -1184,7 +1184,7 @@
      "alt": "SYB trip photo, Japan"
     }
    ],
-   "short": "Sarah"
+   "short": "Sarah W."
   },
   {
    "key": "sarahcat",
@@ -2102,6 +2102,65 @@
     }
    ],
    "short": "Charlie"
+  },
+  {
+   "key": "sarah-kurpiers",
+   "name": "Sarah Kurpiers",
+   "first": "Sarah",
+   "h1": [
+    "Sarah",
+    "Kurpiers."
+   ],
+   "page": "/trip-leaders/sarah-kurpiers",
+   "label": "Trip leader",
+   "tags": [
+    "lead"
+   ],
+   "city": "San Diego",
+   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImRmMjZlZDkxLTk0ZTYtNGNkYi04YmE1LTNmYmQ5ZjNhYjZhYyIsInB1ciI6ImJsb2JfaWQifX0=--c60a274b09a54a9d06a862a5e6e3ec3a989d4569/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/syb-leader-sarah-kurpiers-portrait.jpg",
+   "avpos": "44% 31%",
+   "avzoom": 2.6,
+   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImRmMjZlZDkxLTk0ZTYtNGNkYi04YmE1LTNmYmQ5ZjNhYjZhYyIsInB1ciI6ImJsb2JfaWQifX0=--c60a274b09a54a9d06a862a5e6e3ec3a989d4569/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/syb-leader-sarah-kurpiers-portrait.jpg",
+   "pos": "50% 30%",
+   "story": [
+    {
+     "c": "Hi, I’m Sarah.",
+     "pos": "50% 30%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImRmMjZlZDkxLTk0ZTYtNGNkYi04YmE1LTNmYmQ5ZjNhYjZhYyIsInB1ciI6ImJsb2JfaWQifX0=--c60a274b09a54a9d06a862a5e6e3ec3a989d4569/syb-leader-sarah-kurpiers-portrait.jpg",
+     "alt": "Sarah Kurpiers laughing on the beach at dusk in a white dress"
+    },
+    {
+     "c": "Tree pose, Dolomites",
+     "pos": "50% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjY4MWE2ZGZjLWE3ODEtNDIzYi04YjU3LTYwMzhiMTJjMGU2ZiIsInB1ciI6ImJsb2JfaWQifX0=--90bee3d12e6b36bfc79aca33a56eb6c3f7cfcff1/syb-leader-sarah-kurpiers-dolomites-rock.jpg",
+     "alt": "Sarah in tree pose on top of a boulder in the Dolomites"
+    },
+    {
+     "c": "Catching waves, Nicaragua",
+     "pos": "50% 50%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Ijc0NzExNTE5LTEwM2YtNGU3ZC05OTcyLWY3NDcxNTIxYzdlMiIsInB1ciI6ImJsb2JfaWQifX0=--663cf1ff060775ca59935890585332cbce482949/syb-leader-sarah-kurpiers-surf.jpg",
+     "alt": "Sarah riding a wave in Nicaragua with the big rock behind her"
+    },
+    {
+     "c": "Morning yoga, Nicaragua",
+     "pos": "50% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImIzNDQzNTdkLWFmYmQtNDc5OS04YTFjLTI1NmU5NTFkZWNkMSIsInB1ciI6ImJsb2JfaWQifX0=--a87ae0fd656b2f8d20c6823e53fca9c2f42b12c9/syb-leader-sarah-kurpiers-yoga.jpg",
+     "alt": "Sarah in an SYB top, arms up, leading yoga on a deck above the ocean"
+    },
+    {
+     "c": "Karaoke night, Nicaragua",
+     "pos": "50% 40%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjkyZDhkN2U5LWEyZTAtNDI0MS1hY2Y3LTJlYTMwM2E5ZjczMiIsInB1ciI6ImJsb2JfaWQifX0=--e75dd77fa246e6f5fa04edbab9861e2e20fb678d/syb-leader-sarah-kurpiers-karaoke.jpg",
+     "alt": "Sarah and the crew arm in arm, singing karaoke"
+    },
+    {
+     "c": "Dance party, Nicaragua",
+     "pos": "50% 30%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImVlZTMwZjYwLTBlYzQtNGIyZi05ZjFlLWZiOTVmZDUzMzUyNyIsInB1ciI6ImJsb2JfaWQifX0=--2d0269ac92ea02c69a3a94f03f64be9891967835/syb-leader-sarah-kurpiers-dance.jpg",
+     "alt": "Dancing on the table in a pink wig, arms in the air"
+    }
+   ],
+   "short": "Sarah K."
   }
  ],
  "team": [
