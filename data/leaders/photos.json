@@ -278,6 +278,13 @@
    "name": "syb-leader-sarah-kurpiers-portrait.jpg",
    "w": 1040,
    "h": 1300
+  },
+  "jesus": {
+   "uuid": "705e7196-f260-4ea9-9baa-35f41b352a3e",
+   "hex": "8fffe30ac3b99eda6e7d3008667d409e9013dad5",
+   "name": "syb-leader-jesus-portrait.jpg",
+   "w": 840,
+   "h": 1050
   }
  },
  "about": {
@@ -406,6 +413,21 @@
    "name": "syb-leader-sarah-kurpiers-portrait.jpg",
    "w": 1040,
    "h": 1300
+  },
+  "jesus": {
+   "uuid": "8f9bffaf-d93a-48c9-b566-c4083f61b634",
+   "hex": "50d0594a098c585f58b899e227025d9be81deae8",
+   "name": "syb-leader-jesus-portugal.jpg",
+   "w": 920,
+   "h": 1150,
+   "alt": "Jesus Paez smiling by a pool in the hills, camera in hand"
+  },
+  "jesus-ring": {
+   "uuid": "4f57f3b8-555b-418c-be67-b3dddbe95603",
+   "hex": "e64a0a7af8e357eb848f45a5523b4ddd2e80860f",
+   "name": "syb-leader-jesus-face.jpg",
+   "w": 460,
+   "h": 460
   }
  },
  "erin": {
@@ -3026,6 +3048,33 @@
     }
    ],
    "total": 6
+  },
+  "jesus": {
+   "slides": [
+    {
+     "squad": true,
+     "cap": "Hi, I’m Jesus.",
+     "alt": "Jesus Paez holding the SurfYogaBeer flag on a rock above the bay in Nicaragua",
+     "pos": "50% 30%"
+    },
+    {
+     "uuid": "748f88cf-f09b-4d54-b392-f92f1ee4cd78",
+     "hex": "348856216708c7c246c3d4bb1ef638849272d62e",
+     "name": "syb-leader-jesus-wembley.jpg",
+     "cap": "Game day, Wembley",
+     "alt": "Jesus on the sideline at Wembley with two big cameras",
+     "pos": "50% 30%"
+    },
+    {
+     "uuid": "a0387da7-d027-44c8-bae1-f290f472573d",
+     "hex": "0102fdb0ec64cb9281f9d5d2cfa96cea14ceb8a5",
+     "name": "syb-leader-jesus-madeira.jpg",
+     "cap": "Madeira, Portugal",
+     "alt": "Jesus pointing to the sky on the red cliffs of Madeira, camera in hand",
+     "pos": "50% 45%"
+    }
+   ],
+   "total": 3
   }
  },
  "ring": {
@@ -3049,6 +3098,11 @@
    "about": "sarah-kurpiers-ring",
    "pos": "44% 31%",
    "zoom": 2.6
+  },
+  "jesus": {
+   "about": "jesus-ring",
+   "pos": "50% 50%",
+   "zoom": 1
   }
  }
 }

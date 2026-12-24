@@ -1452,6 +1452,44 @@
     "Social media",
     "Strangers to friends"
    ]
+  },
+  "jesus": {
+   "name": "Jesus Paez",
+   "first": "Jesus",
+   "h1": [
+    "Jesus",
+    "Paez."
+   ],
+   "city": "Portugal",
+   "ig": "jesuspaez19",
+   "chat": "dm",
+   "photographer": true,
+   "role": "SYB trip leader and photographer",
+   "title": "Photographer and Filmmaker",
+   "bio": "Jesus is a photographer and filmmaker based in Portugal. He left civil engineering to pick up a camera, built his own wedding company, and now travels the world doing what he loves. On an SYB trip, he’s part of the crew first: in the water, at the dinner table, and always up for whatever’s next. He also takes the photos, at least until karaoke starts.",
+   "qa": [
+    [
+     "How did you find SYB?",
+     "Through Eli. I came to Nicaragua in December 2026 to take photos and ended up feeling like part of the family.",
+     "real"
+    ],
+    [
+     "Best night on a trip?",
+     "Karaoke night. Definitely a banger. Even if you’re not a singer, the group makes you feel like one.",
+     "real"
+    ],
+    [
+     "Something people wouldn’t guess about you?",
+     "I started studying to be a civil engineer, then quit to follow my dream of becoming a photographer. Now I have my own wedding company, with 50+ weddings, and I travel the world with my camera.",
+     "real"
+    ]
+   ],
+   "chips": [
+    "Photography and video",
+    "Weddings and events",
+    "Karaoke nights",
+    "English, Spanish and Portuguese"
+   ]
   }
  },
  "city_chats": {

@@ -530,6 +530,20 @@
       ],
       "page": "/trip-leaders/sarah-kurpiers",
       "added": "2026-12-23"
+    },
+    "jesus": {
+      "name": "Jesus Paez",
+      "first": "Jesus",
+      "feed": [
+        "Jesus P."
+      ],
+      "aliases": [
+        "Jesus",
+        "Jesus P",
+        "Jesus Paez"
+      ],
+      "page": "/trip-leaders/jesus",
+      "added": "2026-12-24"
     }
   }
 }

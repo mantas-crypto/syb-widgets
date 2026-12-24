@@ -276,7 +276,8 @@ def plan_photos(key, prof, data, ph, card_trips):
         reel.append((blob_url(p), cap, "SYB trip photo, %s" % CAPTION.get(tag, tag), "50% 40%"))
     about = None
     if key in ph.doc["about"] and key != "alex-ski":
-        about = (blob_url(ph.doc["about"][key]), "%s on an SYB trip" % prof["name"])
+        ab = ph.doc["about"][key]            # "alt" (optional): for a portrait that is not from an SYB trip
+        about = (blob_url(ab), ab.get("alt") or "%s on an SYB trip" % prof["name"])
     cards = poster_photos(card_trips, ph, taken)
     feature = None
     if own and own.get("feature"):           # their own landscape photo above the reviews

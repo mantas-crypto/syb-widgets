@@ -2161,6 +2161,48 @@
     }
    ],
    "short": "Sarah K."
+  },
+  {
+   "key": "jesus",
+   "name": "Jesus Paez",
+   "first": "Jesus",
+   "h1": [
+    "Jesus",
+    "Paez."
+   ],
+   "page": "/trip-leaders/jesus",
+   "label": "Trip leader and photographer",
+   "tags": [
+    "lead",
+    "photo"
+   ],
+   "city": "Portugal",
+   "av": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjRmNTdmM2I4LTU1NWItNDE4Yy1iZTY3LWIzZGRkYmU5NTYwMyIsInB1ciI6ImJsb2JfaWQifX0=--e64a0a7af8e357eb848f45a5523b4ddd2e80860f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNDA1LG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--5022e26755fcd481c46bb5e675cd43a94857271f/syb-leader-jesus-face.jpg",
+   "avpos": "50% 50%",
+   "avzoom": 1,
+   "img": "https://static.myeasol.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjcwNWU3MTk2LWYyNjAtNGVhOS05YmFhLTM1ZjQxYjM1MmEzZSIsInB1ciI6ImJsb2JfaWQifX0=--8fffe30ac3b99eda6e7d3008667d409e9013dad5/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2xpbWl0IjpbNTQwLG51bGxdLCJzYXZlciI6eyJzdHJpcCI6dHJ1ZSwicXVhbGl0eSI6ODV9fSwicHVyIjoidmFyaWF0aW9uIn19--2ef123a85fd1d3d1cf4485308252785619b3574f/syb-leader-jesus-portrait.jpg",
+   "pos": "50% 30%",
+   "story": [
+    {
+     "c": "Hi, I’m Jesus.",
+     "pos": "50% 30%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6IjcwNWU3MTk2LWYyNjAtNGVhOS05YmFhLTM1ZjQxYjM1MmEzZSIsInB1ciI6ImJsb2JfaWQifX0=--8fffe30ac3b99eda6e7d3008667d409e9013dad5/syb-leader-jesus-portrait.jpg",
+     "alt": "Jesus Paez holding the SurfYogaBeer flag on a rock above the bay in Nicaragua"
+    },
+    {
+     "c": "Game day, Wembley",
+     "pos": "50% 30%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Ijc0OGY4OGNmLWYwOWItNGQ1NC1iMzkyLWY5MmYxZWU0Y2Q3OCIsInB1ciI6ImJsb2JfaWQifX0=--348856216708c7c246c3d4bb1ef638849272d62e/syb-leader-jesus-wembley.jpg",
+     "alt": "Jesus on the sideline at Wembley with two big cameras"
+    },
+    {
+     "c": "Madeira, Portugal",
+     "pos": "50% 45%",
+     "i": "https://static.myeasol.net/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ImEwMzg3ZGE3LWQwMjctNDRjOC1iYWUxLWYyOTBmNDcyNTczZCIsInB1ciI6ImJsb2JfaWQifX0=--0102fdb0ec64cb9281f9d5d2cfa96cea14ceb8a5/syb-leader-jesus-madeira.jpg",
+     "alt": "Jesus pointing to the sky on the red cliffs of Madeira, camera in hand"
+    }
+   ],
+   "short": "Jesus"
   }
  ],
  "team": [
