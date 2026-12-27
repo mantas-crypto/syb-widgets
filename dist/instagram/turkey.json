@@ -1,8 +1,14 @@
 {
  "tag": "turkey",
  "alt": "SurfYogaBeer Turkey",
- "updated": "2026-10-07",
+ "updated": "2026-12-27",
  "posts": [
+  {
+   "code": "DhdO1WYNVYI",
+   "user": "surfyogabeer",
+   "date": "2026-12-27",
+   "img": "p/DhdO1WYNVYI.jpg"
+  },
   {
    "code": "Dc7AVt1ms7d",
    "user": "surfyogabeer",
@@ -140,12 +146,6 @@
    "user": "surfyogabeer",
    "date": "2023-06-12",
    "img": "p/CtYPdnQIJ55.jpg"
-  },
-  {
-   "code": "CrJMcO4ATX0",
-   "user": "surfyogabeer",
-   "date": "2023-04-17",
-   "img": "p/CrJMcO4ATX0.jpg"
   }
  ]
 }
