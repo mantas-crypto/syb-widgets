@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Reads SYB's Google Business Profile and changes nothing.
 
-It saves what is there now (description, categories, hours, old posts) to gbp/backup/, so there is always an
-"old text" to go back to, and it says which parts of Google's API this sign-in can use.
+It saves what is there now (description, categories, services, hours, photos, old posts) to gbp/backup/, so there is
+always an "old text" to go back to, and it says which parts of Google's API this sign-in can use.
 Only things anybody can already see on Google go in the file. Left out on purpose: the business address,
 account numbers and visitor numbers (this repo is public).
 
@@ -44,17 +44,22 @@ def find_location():
     raise RuntimeError("this Google sign-in sees no Business Profile with our place id")
 
 
-def old_posts(where):
+def read_all(where, what, rows_key, size=100):
+    """Every row of a v4 list (posts, photos)."""
     rows, token = [], None
     while True:
-        q = {"pageSize": 100}
+        q = {"pageSize": size}
         if token:
             q["pageToken"] = token
-        j = base.google_api("GET", V4 + where + "/localPosts", q)
-        rows += j.get("localPosts") or []
+        j = base.google_api("GET", V4 + where + "/" + what, q)
+        rows += j.get(rows_key) or []
         token = j.get("nextPageToken")
         if not token:
             return rows
+
+
+def old_posts(where):
+    return read_all(where, "localPosts", "localPosts")
 
 
 def no_ids(text):
@@ -64,7 +69,7 @@ def no_ids(text):
 def main():
     acct, loc = find_location()
     out, can = {"read_on": datetime.date.today().isoformat()}, {}
-    mask = "title,categories,profile,serviceArea,regularHours,specialHours,moreHours,openInfo,websiteUri,phoneNumbers"
+    mask = "title,categories,profile,serviceArea,regularHours,specialHours,moreHours,openInfo,websiteUri,phoneNumbers,serviceItems"
     try:
         out["profile"] = base.google_api("GET", INFO + loc, {"readMask": mask})
         can["read the profile"] = True
@@ -84,6 +89,14 @@ def main():
         can["read the posts"] = len(posts)
     except RuntimeError as e:
         can["read the posts"] = no_ids(e)[:200]
+    try:
+        photos = read_all(acct + "/" + loc, "media", "mediaItems")
+        out["photos"] = [{"format": m.get("mediaFormat"), "place": (m.get("locationAssociation") or {}).get("category"),
+                          "added": m.get("createTime"), "size": m.get("dimensions"), "url": m.get("googleUrl")}
+                         for m in photos]
+        can["read the photos"] = len(photos)
+    except RuntimeError as e:
+        can["read the photos"] = no_ids(e)[:200]
     try:
         d = datetime.date.today() - datetime.timedelta(days=10)
         j = base.google_api("GET", PERF + loc + ":fetchMultiDailyMetricsTimeSeries", {
