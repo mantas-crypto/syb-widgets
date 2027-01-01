@@ -52,10 +52,9 @@ sys.path.insert(0, HERE)
 import run_in_actions as base  # noqa: E402
 
 SITE = "https://www.surfyogabeer.com"
-# The product list Easol makes for shopping ads, and our own Google Sheet that holds the same list (for the Meta ads).
-EASOL_LISTS = ("https://surfyogabeer.myeasol.com/ads/facebook.csv",
-               "https://docs.google.com/spreadsheets/d/1cCrb9B_bCLhKjPvLoVZ0ELC2i1-3kAdTPwo3ZTmQmVA"
-               "/gviz/tq?tqx=out:csv&sheet=raw")
+# Easol's own product list with every date and price. Our Google Sheet for the Meta ads reads it from Easol by itself.
+EASOL_LIST = ("https://docs.google.com/spreadsheets/d/1cCrb9B_bCLhKjPvLoVZ0ELC2i1-3kAdTPwo3ZTmQmVA"
+              "/gviz/tq?tqx=out:csv&sheet=raw")
 PHOTO_URLS = ("https://raw.githubusercontent.com/mantas-crypto/syb-widgets/main/gbp/photos/",
               "https://cdn.jsdelivr.net/gh/mantas-crypto/syb-widgets@main/gbp/photos/")
 V4 = "https://mybusiness.googleapis.com/v4/"
@@ -133,18 +132,15 @@ def rooms(text):
 
 
 def easol_list():
-    error = ""
-    for url in EASOL_LISTS:
-        try:
-            r = base._request("GET", url, tries=2, headers={"User-Agent": "SYB Google profile job (GitHub Actions)"})
-            found = rooms(r.content.decode("utf-8", "replace")) if r.status_code == 200 else {}
-            if len(found) >= 20:
-                print("Easol's product list: %d dates and prices, from %s" % (len(found), url.split("/")[2]))
-                return found
-            error += " %s: HTTP %s, %d rooms." % (url.split("/")[2], r.status_code, len(found))
-        except RuntimeError as e:
-            error += " %s: %s." % (url.split("/")[2], str(e)[:100])
-    raise Stop("could not read Easol's product list." + error)
+    try:
+        r = base._request("GET", EASOL_LIST)
+    except RuntimeError as e:
+        raise Stop("could not read Easol's product list: %s" % str(e)[:120])
+    found = rooms(r.content.decode("utf-8", "replace")) if r.status_code == 200 else {}
+    if len(found) < 20:
+        raise Stop("could not read Easol's product list: HTTP %s, %d prices" % (r.status_code, len(found)))
+    print("Easol's product list: %d dates and prices" % len(found))
+    return found
 
 
 def check_prices(dates, listed):
