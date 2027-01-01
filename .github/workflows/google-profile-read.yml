@@ -1,0 +1,37 @@
+name: Google profile, read only
+
+# Saves what is on SYB's Google profile right now (gbp/backup/). It changes nothing on Google.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/google-profile-posts"]
+    paths: ["gbp/read_profile.py", ".github/workflows/google-profile-read.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: google-profile
+  cancel-in-progress: false
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Read
+        env:
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+        run: python gbp/read_profile.py
+      - name: Save the copy
+        run: |
+          git config user.name "SYB Google profile"
+          git config user.email "actions@users.noreply.github.com"
+          git add gbp/backup
+          git diff --cached --quiet || (git commit -qm "Google profile as it is today" && git push -q)
