@@ -62,6 +62,24 @@ def old_posts(where):
     return read_all(where, "localPosts", "localPosts")
 
 
+def save_pictures(rows, name):
+    """Small copies (up to 800 px) of the pictures, because Google's own links stop working after a while."""
+    folder = os.path.join(HERE, "backup", "pictures")
+    os.makedirs(folder, exist_ok=True)
+    n = 0
+    for i, url in enumerate(rows, 1):
+        if not url:
+            continue
+        small = re.sub(r"=[swh][0-9][^/]*$", "", url) + "=w800"
+        r = base._request("GET", small)
+        if r.status_code == 200 and r.headers.get("Content-Type", "").startswith("image/"):
+            ext = {"image/png": "png", "image/webp": "webp"}.get(r.headers["Content-Type"].split(";")[0], "jpg")
+            with open(os.path.join(folder, "%s-%02d.%s" % (name, i, ext)), "wb") as f:
+                f.write(r.content)
+            n += 1
+    return n
+
+
 def no_ids(text):
     return re.sub(r"(accounts|locations)/\d+", r"\1/<id>", str(text))
 
@@ -95,6 +113,9 @@ def main():
                           "added": m.get("createTime"), "size": m.get("dimensions"), "url": m.get("googleUrl")}
                          for m in photos]
         can["read the photos"] = len(photos)
+        can["saved small copies"] = {
+            "photos": save_pictures([m["url"] for m in out["photos"]], "photo"),
+            "post pictures": save_pictures([(p["media"] or [{}])[0].get("url") for p in out.get("posts") or []], "post")}
     except RuntimeError as e:
         can["read the photos"] = no_ids(e)[:200]
     try:
