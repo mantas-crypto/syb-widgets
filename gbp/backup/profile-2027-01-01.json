@@ -1,0 +1,743 @@
+{
+ "read_on": "2027-01-01",
+ "profile": {
+  "title": "Surf Yoga Beer",
+  "phoneNumbers": {
+   "primaryPhone": "(917) 900-6821"
+  },
+  "categories": {
+   "primaryCategory": {
+    "name": "categories/gcid:travel_agency",
+    "displayName": "Travel agency",
+    "moreHoursTypes": [
+     {
+      "hoursTypeId": "ACCESS",
+      "displayName": "Access",
+      "localizedDisplayName": "Access"
+     },
+     {
+      "hoursTypeId": "BREAKFAST",
+      "displayName": "Breakfast",
+      "localizedDisplayName": "Breakfast"
+     },
+     {
+      "hoursTypeId": "BRUNCH",
+      "displayName": "Brunch",
+      "localizedDisplayName": "Brunch"
+     },
+     {
+      "hoursTypeId": "DELIVERY",
+      "displayName": "Delivery",
+      "localizedDisplayName": "Delivery"
+     },
+     {
+      "hoursTypeId": "DINNER",
+      "displayName": "Dinner",
+      "localizedDisplayName": "Dinner"
+     },
+     {
+      "hoursTypeId": "DRIVE_THROUGH",
+      "displayName": "Drive through",
+      "localizedDisplayName": "Drive through"
+     },
+     {
+      "hoursTypeId": "HAPPY_HOUR",
+      "displayName": "Happy hours",
+      "localizedDisplayName": "Happy hours"
+     },
+     {
+      "hoursTypeId": "KITCHEN",
+      "displayName": "Kitchen",
+      "localizedDisplayName": "Kitchen"
+     },
+     {
+      "hoursTypeId": "LUNCH",
+      "displayName": "Lunch",
+      "localizedDisplayName": "Lunch"
+     },
+     {
+      "hoursTypeId": "ONLINE_SERVICE_HOURS",
+      "displayName": "Online service hours",
+      "localizedDisplayName": "Online service hours"
+     },
+     {
+      "hoursTypeId": "PICKUP",
+      "displayName": "Pickup",
+      "localizedDisplayName": "Pickup"
+     },
+     {
+      "hoursTypeId": "TAKEOUT",
+      "displayName": "Takeout",
+      "localizedDisplayName": "Takeout"
+     },
+     {
+      "hoursTypeId": "SENIOR_HOURS",
+      "displayName": "Senior hours",
+      "localizedDisplayName": "Senior hours"
+     }
+    ]
+   }
+  },
+  "websiteUri": "https://www.surfyogabeer.com/",
+  "regularHours": {
+   "periods": [
+    {
+     "openDay": "SUNDAY",
+     "openTime": {},
+     "closeDay": "SUNDAY",
+     "closeTime": {
+      "hours": 24
+     }
+    },
+    {
+     "openDay": "MONDAY",
+     "openTime": {},
+     "closeDay": "MONDAY",
+     "closeTime": {
+      "hours": 24
+     }
+    },
+    {
+     "openDay": "TUESDAY",
+     "openTime": {},
+     "closeDay": "TUESDAY",
+     "closeTime": {
+      "hours": 24
+     }
+    },
+    {
+     "openDay": "WEDNESDAY",
+     "openTime": {},
+     "closeDay": "WEDNESDAY",
+     "closeTime": {
+      "hours": 24
+     }
+    },
+    {
+     "openDay": "THURSDAY",
+     "openTime": {},
+     "closeDay": "THURSDAY",
+     "closeTime": {
+      "hours": 24
+     }
+    },
+    {
+     "openDay": "FRIDAY",
+     "openTime": {},
+     "closeDay": "FRIDAY",
+     "closeTime": {
+      "hours": 24
+     }
+    },
+    {
+     "openDay": "SATURDAY",
+     "openTime": {},
+     "closeDay": "SATURDAY",
+     "closeTime": {
+      "hours": 24
+     }
+    }
+   ]
+  },
+  "serviceArea": {
+   "businessType": "CUSTOMER_LOCATION_ONLY",
+   "places": {
+    "placeInfos": [
+     {
+      "placeName": "Italy",
+      "placeId": "ChIJA9KNRIL-1BIRb15jJFz1LOI"
+     },
+     {
+      "placeName": "Kenya",
+      "placeId": "ChIJD5BQg9CAJxgR2W2XobAOO0A"
+     },
+     {
+      "placeName": "Spain",
+      "placeId": "ChIJi7xhMnjjQgwR7KNoB5Qs7KY"
+     },
+     {
+      "placeName": "Belize",
+      "placeId": "ChIJ-foSwT5bXI8RTuMeP02KSvY"
+     },
+     {
+      "placeName": "France",
+      "placeId": "ChIJMVd4MymgVA0R99lHx5Y__Ws"
+     },
+     {
+      "placeName": "Greece",
+      "placeId": "ChIJY2xxEcdKWxMRHS2a3HUXOjY"
+     },
+     {
+      "placeName": "Mexico",
+      "placeId": "ChIJU1NoiDs6BIQREZgJa760ZO0"
+     },
+     {
+      "placeName": "Croatia",
+      "placeId": "ChIJ7ZXdCghBNBMRfxtm4STA86A"
+     },
+     {
+      "placeName": "Iceland",
+      "placeId": "ChIJQ2Dro1Ir0kgRmkXB5TQEim8"
+     },
+     {
+      "placeName": "Morocco",
+      "placeId": "ChIJjcVRlmGICw0Rw_8sxIGT09k"
+     },
+     {
+      "placeName": "Indonesia",
+      "placeId": "ChIJtwRkSdcHTCwRhfStG-dNe-M"
+     },
+     {
+      "placeName": "Nicaragua",
+      "placeId": "ChIJzSL_zgDCEI8RtRWsP-Wn-sg"
+     },
+     {
+      "placeName": "Costa Rica",
+      "placeId": "ChIJJcmsIWLlko8RK5qBNSX3VGI"
+     },
+     {
+      "placeName": "London, UK",
+      "placeId": "ChIJdd4hrwug2EcRmSrV3Vo6llI"
+     },
+     {
+      "placeName": "Philippines",
+      "placeId": "ChIJY96HXyFTQDIRV9opeu-QR3g"
+     },
+     {
+      "placeName": "United States",
+      "placeId": "ChIJCzYy5IS16lQRQrfeQ5K5Oxw"
+     },
+     {
+      "placeName": "New York, NY, USA",
+      "placeId": "ChIJOwg_06VPwokRYv534QaPC8g"
+     }
+    ]
+   },
+   "regionCode": "US"
+  },
+  "openInfo": {
+   "status": "OPEN",
+   "canReopen": true,
+   "openingDate": {
+    "year": 2014,
+    "month": 11
+   }
+  },
+  "profile": {
+   "description": "We host active and social group travel adventures around the world!"
+  }
+ },
+ "attributes": [
+  {
+   "name": "attributes/offers_online_appointments",
+   "valueType": "BOOL",
+   "values": [
+    true
+   ]
+  },
+  {
+   "name": "attributes/welcomes_lgbtq",
+   "valueType": "BOOL",
+   "values": [
+    true
+   ]
+  },
+  {
+   "name": "attributes/url_appointment",
+   "valueType": "URL",
+   "uriValues": [
+    {
+     "uri": "https://www.surfyogabeer.com/contact-us"
+    }
+   ]
+  },
+  {
+   "name": "attributes/url_instagram",
+   "valueType": "URL",
+   "uriValues": [
+    {
+     "uri": "https://instagram.com/surfyogabeer/"
+    }
+   ]
+  },
+  {
+   "name": "attributes/url_whatsapp",
+   "valueType": "URL",
+   "uriValues": [
+    {
+     "uri": "https://wa.me/19179006821"
+    }
+   ]
+  },
+  {
+   "name": "attributes/url_facebook",
+   "valueType": "URL",
+   "uriValues": [
+    {
+     "uri": "https://www.facebook.com/surfyogabeer"
+    }
+   ]
+  },
+  {
+   "name": "attributes/url_youtube",
+   "valueType": "URL",
+   "uriValues": [
+    {
+     "uri": "https://www.youtube.com/channel/UCNTFddTs-gNtiQ0VJWquoyg"
+    }
+   ]
+  },
+  {
+   "name": "attributes/url_text_messaging",
+   "valueType": "URL",
+   "uriValues": [
+    {
+     "uri": "sms:19179006821"
+    }
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "createTime": "2026-08-05T18:19:05.454984Z",
+   "updateTime": "2026-08-05T18:19:05.454984Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "🌴 Thanksgiving in the warm tropical waters? Yes, really. Our original Nicaragua trip, the one that started it all, is back this November with three Thanksgiving-week dates.\n\n📅 Nov 16–21 · Nov 21–26 · Nov 26–Dec 1\n🏄 Beginner & intermediate friendly\n\nSpots are capped at 16. Grab yours before the holiday rush 👉 ",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "https://surfyogabeer.com/nicaragua/surf-yoga-beer"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKELbO__y8kefXYA",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPOqgiYCxA7-Szrt81YYEav688GuCweweK7r0OZ"
+    }
+   ]
+  },
+  {
+   "createTime": "2026-07-29T14:49:57.952640Z",
+   "updateTime": "2026-07-29T14:49:57.952640Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Booked two days before takeoff. Came home with 40 new friends.\n\nThat's how Blake's Amalfi Coast week went. Early 40s, first time leaving the country on his own, sure he'd made a mistake. By the layover to Naples he was already deep in the group chat. By the last night on a Positano rooftop, he wasn't a stranger to anyone.\n\nBoat days off the coast. Sunrise sweat. A hike down to a private beach club. Aperitivo somewhere between islands. All of it built so you don't have to plan a thing — just show up and do.\n\nThat's the whole SYB thing. Don't think, just do. Come solo, leave with a crew.\n\nRead Blake's story: \n\nYour two-days-before moment is waiting → https://www.surfyogabeer.com/calendar",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEMC6s_SWq5nLuwE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipNPg5nRdGjLCsCvSIkTPYWr7CIgk3pfBX_ILOGn"
+    }
+   ]
+  },
+  {
+   "createTime": "2026-07-20T14:10:46.538068Z",
+   "updateTime": "2026-07-20T14:16:02.621649Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "SINGLES ONLY. NICARAGUA. 🏄\nWe're inviting single people only for the first time ever on one of our trips. Let's see if some magic can happen. \n\n💪 Big morning workouts\n🌊 Learning to surf\n🐴 Horseback riding on the beach\n💆 Massages\n🍽️ Long group dinners\n🍻 Open bar (obviously)\n🌅 Sunset yoga sessions\n\n📍 Playa Maderas, Nicaragua\n🗓️ Feb 13–18, 2027",
+   "callToAction": {
+    "actionType": "BOOK",
+    "url": "https://www.surfyogabeer.com/products/nicaragua/2027-02-13"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEIa_1aWuzICWYg",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipNViJkwbx9pIt4_OzvN1wSxDPCl9ysUZulmLSA1"
+    }
+   ]
+  },
+  {
+   "createTime": "2026-07-06T22:46:25.166502Z",
+   "updateTime": "2026-07-06T22:48:14.816587Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Nicaragua, Spring 2027. We just dropped 9 new trips.\n\nSurf, yoga, beer, all in good balance. Come solo, leave with a squad.\n\nPick your week: surfyogabeer.com/explore",
+   "callToAction": {
+    "actionType": "SHOP",
+    "url": "https://surfyogabeer.com/nicaragua"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEODg1u_T6r-gBA",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPEheNkwVVR3YmbGrB4_zNz5mr-APT8lKxuJc4n"
+    }
+   ]
+  },
+  {
+   "createTime": "2026-06-17T19:34:28.368793Z",
+   "updateTime": "2026-06-17T19:34:28.368793Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "What a day with us actually looks like in the Dolomites 🇮🇹 The itinerary's done, the logistics are handled — you just show up and live it.",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "https://www.surfyogabeer.com/dolomites"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEJi8hfXC_YvP2AE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPvG-gG9acrMgOO6YQkPjWMWYIkuth9-6YGcOSJ"
+    }
+   ]
+  },
+  {
+   "createTime": "2024-06-02T14:37:57.692140Z",
+   "updateTime": "2024-06-02T14:37:57.692140Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "2024 Top Fitness Inspired Holidays",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "https://www.surfyogabeer.com/blog/2024-top-fitness-inspired-holidays"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICzweS9gwE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipNDAGvdetVZLYp0L6LxZKt7yo0b8PjPelnlDAs-"
+    }
+   ]
+  },
+  {
+   "createTime": "2024-02-19T15:05:38.079625Z",
+   "updateTime": "2024-02-19T15:05:38.079625Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Mexico's Top Undiscovered Beach Town: Puerto Escondido",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "https://www.surfyogabeer.com/blog/puerto-escondido-your-next-trip"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICdr5eO4QE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPLms-Q5JHjZfC2Da4joaE23fe38buMBHxxJtEd"
+    }
+   ]
+  },
+  {
+   "createTime": "2024-01-17T22:22:20.033140Z",
+   "updateTime": "2024-01-17T22:22:20.033140Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Allow me to paint a picture for you: City noise as you’re falling asleep after a long day, relentless work hours, daily grind that seems unending. Sound familiar? But what if I told you there's a way to break free from the mundane, reconnect with yourself and others, and do something EPIC, without the hassle of planning? That's where social travel, like joining a SurfYogaBeer trip, comes in, and I'm here to give you the lowdown on why you need to join in 2024.\n\nREAD MORE ON OUR BLOG",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "https://www.surfyogabeer.com/blog/social-travel-in-your-30s"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICNy9an_QE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPvZgqYviwx0GSZzFAHCll-XXqjwJth7t04ga_r"
+    }
+   ]
+  },
+  {
+   "createTime": "2023-11-02T23:51:41.610759Z",
+   "updateTime": "2023-11-02T23:51:41.610759Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Top Mexico City Recommendations",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "https://www.surfyogabeer.com/blog/top-mexico-city-recommendations"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICF2-HL4gE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipN_us23f5q0GK1JAtGIE6GYdk09k_rGvmhp4pgx"
+    }
+   ]
+  },
+  {
+   "createTime": "2023-09-18T22:07:34.435017Z",
+   "updateTime": "2023-09-18T22:07:34.435017Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "From New Jersey to Morocco - Tom’s First Time Overseas",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "https://www.surfyogabeer.com/blog/from-new-jersey-to-morocco-tom-s-first-time-overseas-with-surfyogabeer"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICZ29fiNw",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipMkQhgwrVUQMt01F-vBitGEauT0q51GMMEbCsjH"
+    }
+   ]
+  },
+  {
+   "createTime": "2023-07-26T23:33:42.692364Z",
+   "updateTime": "2023-07-26T23:33:42.692364Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "BLOG POST: From Scrubs to Surf - Hear Natalie's Story",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "https://www.surfyogabeer.com/blog/2023-sybeinspired-foundation-in-action-featuring-natalie-agudo"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICpkO-fXQ",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipMB_QhcYSDCudjyrzM3-Wy57kFGjqhQEn2n1Akt"
+    }
+   ]
+  },
+  {
+   "createTime": "2023-01-16T16:52:00.810606Z",
+   "updateTime": "2023-01-16T16:52:00.810606Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "The Best Surf Spots in Mexico\nhttps://www.surfyogabeer.com/blog/best-surf-spots-in-mexico",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgIDByo_UlgE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPvbgiz497hHNzsesSQ8PkGrKmDw9zGq2YQRwjI"
+    }
+   ]
+  },
+  {
+   "createTime": "2023-01-03T18:45:56.677211Z",
+   "updateTime": "2023-01-03T18:45:56.677211Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "The Best Time of Year for Skiing in France\nhttps://www.surfyogabeer.com/blog/the-best-time-of-year-for-skiing-in-france",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICB08nzbQ",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipP2l__bXpzdqeoMwhNoirNsN561MUeaeYU16H4E"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-12-19T17:30:59.274833Z",
+   "updateTime": "2022-12-19T17:30:59.274833Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Traveling Solo Next Year? Where You Should Go & Why\nhttps://www.surfyogabeer.com/blog/traveling-solo-next-year-where-you-should-go-why",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICBnPm--gE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipM2VORNZaaoc5vfck1A9MgJNn375BYw2UB29X2e"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-12-02T18:37:21.598620Z",
+   "updateTime": "2022-12-02T18:37:21.598620Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Island Hopping around the Philippines: The SurfYogaBeer Way\nhttps://www.surfyogabeer.com/blog/island-hopping-around-the-philippines",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgID-8YbqQQ",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPqePVJb39tR2GcZ_tBpKJS8Uv4zTtGlU72zpvx"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-11-15T18:29:29.082136Z",
+   "updateTime": "2022-11-15T18:29:29.082136Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "SYB Remote: A Day in the Life\nhttps://www.surfyogabeer.com/blog/syb-remote-a-day-in-the-life",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgIC-l8W9vwE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipM1GaH-NUP1bi1UCg8q7jQQpWl3XGxmF8fZ99LZ"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-10-24T15:01:56.477466Z",
+   "updateTime": "2022-10-24T15:01:56.477466Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "3 Bucket List Items in Chamonix, France\nhttps://www.surfyogabeer.com/blog/3-bucket-list-items-in-chamonix-france",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgIC-oNuk3AE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipOUUJ9stBQEM9v5V6RU-6dSY8yOGfgzAfUMpTUq"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-09-12T13:17:43.482332Z",
+   "updateTime": "2022-09-12T13:17:43.482332Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Reflections: SurfYogaBeer Iceland 2022\nhttps://www.surfyogabeer.com/blog/reflections-surfyogabeer-iceland-2022",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICehqGscA",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipNs22HfSRImW_wZpxSk1fju4KO1gK7RsULyACgh"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-08-30T12:09:18.788215Z",
+   "updateTime": "2022-08-30T12:09:18.788215Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "The Guide to Traveling Europe as a Solo Female Traveler\nhttps://www.surfyogabeer.com/blog/the-guide-to-traveling-europe-as-a-solo-female-traveler",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgIDuu4CF8gE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipNZG8yT8BuXQBUw7nD_jeUD9vfu96ukkQWC6jSt"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-08-11T19:16:26.099901Z",
+   "updateTime": "2022-08-11T19:16:26.099901Z",
+   "state": "REJECTED",
+   "topicType": "STANDARD",
+   "summary": "6 \"Where to Go\" Spots in Havana, Cuba\nhttps://www.surfyogabeer.com/blog/6-where-to-go-spots-in-havana-cuba",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgIDu8MHE_QE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipOeL2mASeMd4eY-rjh4lSR_UInvraJJa3Ar-QRU"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-07-13T16:25:28.812705Z",
+   "updateTime": "2022-07-13T16:25:28.812705Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "The Best Iceland Extended Layover Hack\nhttps://www.surfyogabeer.com/blog/the-best-iceland-extended-layover-hack",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgIDOs42PIw",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipOR_IvH6XPQVCDW6bMsY4DuvnzqjlSbdxwON3_1"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-07-13T16:20:16.154627Z",
+   "updateTime": "2022-07-13T16:20:16.154627Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "Playa Maderas, Nicaragua Local Guide\nhttps://www.surfyogabeer.com/blog/playa-maderas-local-guide",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgIDOs9XD0QE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipPBHUa9lywJ7Ep_wJLypeejSV9YaAvYybgAzLpr"
+    }
+   ]
+  },
+  {
+   "createTime": "2022-07-13T16:18:24.792363Z",
+   "updateTime": "2022-07-13T16:20:49.313642Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "4 of the Best Destinations for Solo Travel\nhttps://www.surfyogabeer.com/blog/4-of-the-best-destinations-for-solo-travel",
+   "callToAction": null,
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgIDOs5XZgQE",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipO-aBHn1Mqf0x09nHV_zrQzh_yFyL3Lr40D82Ma"
+    }
+   ]
+  },
+  {
+   "createTime": "2021-07-31T18:15:45.851364Z",
+   "updateTime": "2021-07-31T18:15:45.851364Z",
+   "state": "LIVE",
+   "topicType": "STANDARD",
+   "summary": "We'rrrrre Back! BIGGER and better than ever, check out 2022 line up of Nicaragua, Kenya, Croatia, Iceland, Italy and more!!!",
+   "callToAction": {
+    "actionType": "LEARN_MORE",
+    "url": "http://www.surfyogabeer.com/"
+   },
+   "event": null,
+   "offer": null,
+   "searchUrl": "https://local.google.com/place?id=13120980834654901831&use=posts&lpsid=CIHM0ogKEICAgICajuOdCA",
+   "media": [
+    {
+     "format": "PHOTO",
+     "url": "https://lh3.googleusercontent.com/p/AF1QipO6t0x5iTX0paxSzUhHbpSRk-huL8CgE6TDmHKc"
+    }
+   ]
+  }
+ ]
+}
