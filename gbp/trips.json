@@ -1,0 +1,191 @@
+{
+ "on": true,
+ "first": [
+  "nicaragua",
+  "zermatt",
+  "bali",
+  "morocco"
+ ],
+ "trips": {
+  "nicaragua": {
+   "calendar_name": "Surf Yoga Beer",
+   "place_name": "Nicaragua",
+   "place": "Playa Maderas, Nicaragua",
+   "link": "https://www.surfyogabeer.com/nicaragua/surf-yoga-beer",
+   "hook": "Surf in the morning, yoga at sunset. 🏄",
+   "what": "Daily surf lessons, morning workouts with monkeys watching, a catamaran day and a bonfire on the beach. Never surfed? Most people are beginners.",
+   "group": "Groups of 8 to 16 with our own leaders.",
+   "photos": [
+    "nicaragua-1.jpg",
+    "nicaragua-2.jpg",
+    "nicaragua-3.jpg",
+    "nicaragua-4.jpg",
+    "nicaragua-5.jpg",
+    "nicaragua-6.jpg"
+   ]
+  },
+  "zermatt": {
+   "calendar_name": "Swiss on the Rocks",
+   "place_name": "Zermatt",
+   "place": "Zermatt, Switzerland",
+   "link": "https://www.surfyogabeer.com/switzerland",
+   "hook": "Ski Switzerland in the morning, have pasta in Italy for lunch. ⛷️",
+   "what": "Five ski days for all levels: we split into groups by pace. The village has no cars, and apres starts on the slope. The Italian side needs an extra lift ticket.",
+   "group": "Up to 16 people with our own leaders.",
+   "price_note": "lift pass included",
+   "note": "Our first time in Zermatt. The photo is our crew in Chamonix, France.",
+   "photos": [
+    "zermatt-1.jpg"
+   ]
+  },
+  "bali": {
+   "calendar_name": "Bali Activated",
+   "place_name": "Bali",
+   "place": "Canggu, Bali",
+   "link": "https://www.surfyogabeer.com/bali",
+   "hook": "One villa in Bali. You never repack. 🌴",
+   "what": "A surf lesson with your own coach, Muay Thai, padel, ATVs, white water rafting and a boat day at Nusa Penida. Then sauna, ice bath and a spa day.",
+   "group": "Groups of 18 to 24 with our own leaders.",
+   "photos": [
+    "bali-1.jpg",
+    "bali-2.jpg",
+    "bali-3.jpg",
+    "bali-4.jpg"
+   ]
+  },
+  "morocco": {
+   "calendar_name": "Desert Dopeness",
+   "place_name": "Morocco",
+   "place": "Marrakech, the Agafay desert and Taghazout, Morocco",
+   "link": "https://www.surfyogabeer.com/morocco",
+   "hook": "City, desert, surf. Three Moroccos in one week. 🐪",
+   "what": "A sunrise balloon ride, two nights at a desert camp, camels and ATVs, then a surf lesson on the Atlantic. Dinner is included every night.",
+   "group": "Groups of 12 to 20 with our own leaders.",
+   "photos": [
+    "morocco-1.jpg",
+    "morocco-2.jpg",
+    "morocco-3.jpg"
+   ]
+  },
+  "surf-camp": {
+   "calendar_name": "Surf Camp",
+   "place_name": "Nicaragua",
+   "place": "Playa Maderas, Nicaragua",
+   "link": "https://www.surfyogabeer.com/nicaragua/surf-camp",
+   "hook": "Surf camp for grown-ups. 🏄",
+   "what": "Two coached sessions a day. The coaches film your waves, you watch them together, then you go back out and fix one thing. Beginners welcome. Workouts, sunset yoga and a boat day fill the rest.",
+   "group": "Groups of 8 to 14 with our own leaders.",
+   "photos": [
+    "surf-camp-1.jpg",
+    "surf-camp-2.jpg",
+    "surf-camp-3.jpg"
+   ]
+  },
+  "amalfi": {
+   "calendar_name": "Mambo Italiano",
+   "place_name": "Amalfi",
+   "place": "Amalfi Coast, Italy",
+   "link": "https://www.surfyogabeer.com/amalfi",
+   "hook": "The Amalfi Coast by boat, not by bus. 🍋",
+   "what": "Boat days to Capri and Positano, a tour of Pompeii, lunch at a winery on Vesuvius and a pizza night where you make the dough. Group workouts in the morning.",
+   "group": "Groups of 30 to 50 with our own leaders.",
+   "photos": [
+    "amalfi-1.jpg",
+    "amalfi-2.jpg",
+    "amalfi-3.jpg",
+    "amalfi-4.jpg"
+   ]
+  },
+  "kenya": {
+   "calendar_name": "Safari Stylin'",
+   "place_name": "Kenya",
+   "place": "Nairobi, Lake Naivasha and the Masai Mara, Kenya",
+   "link": "https://www.surfyogabeer.com/kenya",
+   "hook": "Safari with a crew. We go when the herd starts to come. 🦒",
+   "what": "Three nights in the Masai Mara with 4x4 game drives, baby elephants, giraffes that eat from your hand, bikes through Hell's Gate and a boat past the hippos. Park fees and the flight back to Nairobi are included.",
+   "group": "Groups of 18 to 24 with our own leaders.",
+   "photos": [
+    "kenya-1.jpg",
+    "kenya-2.jpg",
+    "kenya-3.jpg",
+    "kenya-4.jpg"
+   ]
+  },
+  "croatia": {
+   "calendar_name": "Island Takeover",
+   "place_name": "Croatia",
+   "place": "Lopud island, near Dubrovnik, Croatia",
+   "link": "https://www.surfyogabeer.com/croatia",
+   "hook": "An island with no cars, and a pirate ship. 🏴‍☠️",
+   "what": "Kayak to sea caves, hike up to the fortress, spend a day on the ship and tour old Dubrovnik. Workouts by the sea in the morning, a black tie party to finish.",
+   "group": "Groups of 25 to 45 with our own leaders.",
+   "photos": [
+    "croatia-1.jpg",
+    "croatia-2.jpg",
+    "croatia-3.jpg",
+    "croatia-4.jpg",
+    "croatia-5.jpg"
+   ]
+  },
+  "iceland": {
+   "calendar_name": "Fire and Ice",
+   "place_name": "Iceland",
+   "place": "The south coast and Reykjavik, Iceland",
+   "link": "https://www.surfyogabeer.com/iceland",
+   "hook": "Walk behind a waterfall, then sit in a hot river. 🌋",
+   "what": "Skogafoss, black sand beaches, off road into Thorsmork, a volcano hike, the Blue Lagoon and a last night out in Reykjavik. All entrances are included.",
+   "group": "Groups of 20 to 35 with our own leaders.",
+   "photos": [
+    "iceland-1.jpg",
+    "iceland-2.jpg",
+    "iceland-3.jpg",
+    "iceland-4.jpg"
+   ]
+  },
+  "riviera": {
+   "calendar_name": "Bonjour Cote d'Azur",
+   "place_name": "South of France",
+   "place": "Cassis, the Verdon Gorge and Saint-Tropez, France",
+   "link": "https://www.surfyogabeer.com/south-of-france",
+   "hook": "See the Riviera from a kayak. 🚣",
+   "what": "Paddle to coves you only reach by water, float down the Verdon Gorge, bike through the vineyards and stop for photos in the lavender. The week ends with July 4th at a beach club in Saint-Tropez.",
+   "group": "Groups of 20 to 26 with our own leaders.",
+   "photos": [
+    "riviera-1.jpg",
+    "riviera-2.jpg",
+    "riviera-3.jpg"
+   ]
+  },
+  "dolomites": {
+   "calendar_name": "YOLO - MITES",
+   "place_name": "Dolomites",
+   "place": "Merano and Lake Garda, Italy",
+   "link": "https://www.surfyogabeer.com/dolomites",
+   "hook": "Hike the Dolomites. Earn the strudel. 🥨",
+   "what": "The Seceda ridge, the Catinaccio peaks, stops at mountain huts and a jump into an ice cold alpine lake. Then a boat day on Lake Garda. Chair lifts are included.",
+   "group": "Groups of 15 to 35 with our own leaders.",
+   "photos": [
+    "dolomites-1.jpg",
+    "dolomites-2.jpg",
+    "dolomites-3.jpg",
+    "dolomites-4.jpg",
+    "dolomites-5.jpg"
+   ]
+  },
+  "turkey": {
+   "calendar_name": "Blue Voyage",
+   "place_name": "Turkey",
+   "place": "Marmaris and the coves around it, Turkey",
+   "link": "https://www.surfyogabeer.com/turkey",
+   "hook": "A wooden boat, quiet coves and one long table for dinner. ⛵",
+   "what": "You live on a gulet with a full crew and a private chef. Jet skis, paddleboards, daily hikes, old ruins and a day at D Maris Bay.",
+   "group": "Up to 16 people with our own leaders.",
+   "photos": [
+    "turkey-1.jpg",
+    "turkey-2.jpg",
+    "turkey-3.jpg",
+    "turkey-4.jpg"
+   ]
+  }
+ }
+}

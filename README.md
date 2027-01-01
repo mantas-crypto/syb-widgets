@@ -122,3 +122,18 @@ WhatsApp, once in Easol head HTML (sitewide):
 
 surfyogabeer.com/partner, the B2B page for corporate retreats (outcomes first; Ontario retreats, Nicaragua team trips,
 custom trips), lives in pages/partner (source, photos, build script, live CSS and JS). See pages/partner/README.md.
+
+## Google profile (Surf Yoga Beer on Google), since Jan 1 2027
+
+One post a week on our Google profile, by itself: the next open dates of one trip, the price, who comes and a real
+trip photo that was never used before. No computer and no Zapier.
+
+- `gbp/weekly_post.py` with `.github/workflows/google-profile-post.yml` makes and sends the post. The SYB Ops run opens
+  our calendar once a week and starts the job with that day's dates. How it works, step by step: top of the script.
+- `gbp/trips.json` has the texts Mantas approved and the photo list. To stop the posts, set `"on"` to false there.
+- The photos are in the branch `google-profile-photos`, on purpose not on main: the website loads from main through
+  jsDelivr, which officially supports only 50 MB per folder, and main is above that already.
+- `gbp/posted.json` lists what went up with which photo, `gbp/status.json` has the last result in one line.
+- `gbp/read_profile.py` saves what is on the profile right now, `gbp/profile_numbers.py` reads views and clicks (sealed,
+  because this repo is public). Both change nothing on Google.
+- Never put the address, account numbers, visitor numbers or guest names in this repo.
