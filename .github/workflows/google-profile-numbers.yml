@@ -1,0 +1,41 @@
+name: Google profile, numbers (sealed)
+
+# How many people see SYB's Google profile and click through to our site. Changes nothing on Google.
+# The numbers are not public, this repo is: the job seals them with the key you give it. How: top of gbp/profile_numbers.py.
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "Public half of a fresh key (python gbp/profile_numbers.py --make-key my.key)"
+        type: string
+        required: true
+      from:
+        description: "First day, like 2026-12-01"
+        type: string
+        required: true
+      to:
+        description: "Last day, like 2027-01-04"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests pynacl
+      - name: Read and seal
+        env:
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          KEY: ${{ inputs.key }}
+          FROM: ${{ inputs.from }}
+          TO: ${{ inputs.to }}
+        run: python gbp/profile_numbers.py
