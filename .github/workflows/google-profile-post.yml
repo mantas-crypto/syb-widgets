@@ -2,14 +2,17 @@ name: Google profile, weekly post
 
 # One post a week on SYB's Google profile: the next open dates of one trip, with a real trip photo.
 # No computer and no Zapier. What it does, step by step: top of gbp/weekly_post.py.
-# The timer tries Tuesday to Friday, because GitHub sometimes skips a start. It posts only when the newest post is
-# at least six days old, so it can't post twice in a week.
+# The SYB Ops run starts it once a week with that day's dates from our calendar (the "calendar" box).
+# It posts only when the newest post is at least six days old, so it can't post twice in a week.
 # To stop it: set "on" to false in gbp/trips.json.
+run-name: "Google post ${{ github.event_name == 'push' && '(test of the price list)' || inputs.post && '(post)' || '(rehearsal)' }}"
 on:
-  schedule:
-    - cron: "23 14 * * 2-5"   # 14:23 UTC = 9:23am New York in winter, 10:23am in summer
   workflow_dispatch:
     inputs:
+      calendar:
+        description: "Today's dates from surfyogabeer.com/calendar, written the way the top of gbp/weekly_post.py shows"
+        type: string
+        required: true
       post:
         description: "Really post (off = rehearsal, changes nothing)"
         type: boolean
@@ -45,5 +48,6 @@ jobs:
         env:
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
-          HOW: ${{ github.event_name == 'push' && '--facts' || (github.event_name == 'schedule' || inputs.post) && '--post' || '' }}
+          CALENDAR: ${{ inputs.calendar }}
+          HOW: ${{ github.event_name == 'push' && '--check-list' || inputs.post && '--post' || '' }}
         run: python gbp/weekly_post.py $HOW
