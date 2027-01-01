@@ -29,9 +29,9 @@ When something is off it posts nothing and says why in status.json. The SYB Ops 
   python gbp/weekly_post.py --check-list                only reads Easol's product list and counts it
 In GitHub the calendar comes in the environment variable CALENDAR instead of a file.
 
+The photos (4:3, no camera data inside) are in the branch google-profile-photos.
 Files (in gbp/, or the folder given with --data):
   trips.json    the switch ("on"), the texts and the photo list for each trip
-  photos/       the photos, 4:3, no camera data inside
   posted.json   what went up, with which photo
   status.json   the last result in one line
 """
@@ -55,8 +55,9 @@ SITE = "https://www.surfyogabeer.com"
 # Easol's own product list with every date and price. Our Google Sheet for the Meta ads reads it from Easol by itself.
 EASOL_LIST = ("https://docs.google.com/spreadsheets/d/1cCrb9B_bCLhKjPvLoVZ0ELC2i1-3kAdTPwo3ZTmQmVA"
               "/gviz/tq?tqx=out:csv&sheet=raw")
-PHOTO_URLS = ("https://raw.githubusercontent.com/mantas-crypto/syb-widgets/main/gbp/photos/",
-              "https://cdn.jsdelivr.net/gh/mantas-crypto/syb-widgets@main/gbp/photos/")
+# The photos sit in a branch of their own, so the main branch, which the website loads from, stays small.
+PHOTO_URLS = ("https://raw.githubusercontent.com/mantas-crypto/syb-widgets/google-profile-photos/",
+              "https://cdn.jsdelivr.net/gh/mantas-crypto/syb-widgets@google-profile-photos/")
 V4 = "https://mybusiness.googleapis.com/v4/"
 DAYS_BETWEEN = 6        # the newest post has to be this old
 MIN_LEAD_DAYS = 28      # dates that start sooner are left out
