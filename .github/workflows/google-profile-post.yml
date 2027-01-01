@@ -1,0 +1,49 @@
+name: Google profile, weekly post
+
+# One post a week on SYB's Google profile: the next open dates of one trip, with a real trip photo.
+# No computer and no Zapier. What it does, step by step: top of gbp/weekly_post.py.
+# The timer tries Tuesday to Friday, because GitHub sometimes skips a start. It posts only when the newest post is
+# at least six days old, so it can't post twice in a week.
+# To stop it: set "on" to false in gbp/trips.json.
+on:
+  schedule:
+    - cron: "23 14 * * 2-5"   # 14:23 UTC = 9:23am New York in winter, 10:23am in summer
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Really post (off = rehearsal, changes nothing)"
+        type: boolean
+        default: false
+  push:
+    branches: ["claude/google-profile-posts"]
+    paths: ["gbp/weekly_post.py", ".github/workflows/google-profile-post.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: google-profile
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Git name
+        run: |
+          git config user.name "SYB Google profile"
+          git config user.email "actions@users.noreply.github.com"
+      - name: Post
+        env:
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          HOW: ${{ github.event_name == 'push' && '--facts' || (github.event_name == 'schedule' || inputs.post) && '--post' || '' }}
+        run: python gbp/weekly_post.py $HOW
